@@ -1,0 +1,287 @@
+{
+  "summary": [
+    {
+      "model": "O1-LSTM (L-LR2)",
+      "train_samples": 2000,
+      "n_seeds": 3,
+      "val_macro_f1_mean": 88.0555,
+      "val_macro_f1_std": 0.4939,
+      "test_macro_f1_mean": 86.9836,
+      "test_macro_f1_std": 0.2634,
+      "test_accuracy_mean": 88.2612,
+      "test_accuracy_std": 0.1591,
+      "avg_train_sec": 14.38
+    },
+    {
+      "model": "O1-IndoBERT (B-WD1)",
+      "train_samples": 2000,
+      "n_seeds": 3,
+      "val_macro_f1_mean": 95.1353,
+      "val_macro_f1_std": 0.3399,
+      "test_macro_f1_mean": 94.3317,
+      "test_macro_f1_std": 0.3345,
+      "test_accuracy_mean": 94.8514,
+      "test_accuracy_std": 0.2221,
+      "avg_train_sec": 203.64
+    }
+  ],
+  "lstm_runs": [
+    {
+      "exp_id": "O1-LSTM",
+      "seed": 42,
+      "train_samples": 2000,
+      "vocab_size": 3254,
+      "best_epoch": 18,
+      "val_macro_f1": 88.5228,
+      "test_metrics": {
+        "accuracy": 88.0847,
+        "macro_f1": 86.6795,
+        "weighted_f1": 87.9549,
+        "per_class": {
+          "negative_0": {
+            "precision": 86.1833,
+            "recall": 78.8486,
+            "f1": 82.3529,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 88.9902,
+            "recall": 93.1152,
+            "f1": 91.006,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            630,
+            169
+          ],
+          [
+            101,
+            1366
+          ]
+        ],
+        "pred_distribution": {
+          "0": 731,
+          "1": 1535
+        },
+        "loss": 0.768801
+      },
+      "pure_train_sec": 15.0972
+    },
+    {
+      "exp_id": "O1-LSTM",
+      "seed": 100,
+      "train_samples": 2000,
+      "vocab_size": 3254,
+      "best_epoch": 13,
+      "val_macro_f1": 88.1049,
+      "test_metrics": {
+        "accuracy": 88.3054,
+        "macro_f1": 87.1292,
+        "weighted_f1": 88.2762,
+        "per_class": {
+          "negative_0": {
+            "precision": 84.1432,
+            "recall": 82.3529,
+            "f1": 83.2385,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 90.4987,
+            "recall": 91.5474,
+            "f1": 91.02,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            658,
+            141
+          ],
+          [
+            124,
+            1343
+          ]
+        ],
+        "pred_distribution": {
+          "0": 782,
+          "1": 1484
+        },
+        "loss": 0.72763
+      },
+      "pure_train_sec": 15.2116
+    },
+    {
+      "exp_id": "O1-LSTM",
+      "seed": 2026,
+      "train_samples": 2000,
+      "vocab_size": 3254,
+      "best_epoch": 14,
+      "val_macro_f1": 87.5388,
+      "test_metrics": {
+        "accuracy": 88.3936,
+        "macro_f1": 87.142,
+        "weighted_f1": 88.3246,
+        "per_class": {
+          "negative_0": {
+            "precision": 85.2632,
+            "recall": 81.1014,
+            "f1": 83.1302,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 89.9734,
+            "recall": 92.3654,
+            "f1": 91.1537,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            648,
+            151
+          ],
+          [
+            112,
+            1355
+          ]
+        ],
+        "pred_distribution": {
+          "0": 760,
+          "1": 1506
+        },
+        "loss": 0.773385
+      },
+      "pure_train_sec": 12.818
+    }
+  ],
+  "indobert_runs": [
+    {
+      "exp_id": "O1-IndoBERT",
+      "seed": 42,
+      "train_samples": 2000,
+      "best_epoch": 2,
+      "val_macro_f1": 94.9269,
+      "test_metrics": {
+        "accuracy": 94.6161,
+        "macro_f1": 93.9694,
+        "weighted_f1": 94.5516,
+        "per_class": {
+          "negative_0": {
+            "precision": 96.6897,
+            "recall": 87.7347,
+            "f1": 91.9948,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 93.6405,
+            "recall": 98.364,
+            "f1": 95.9441,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            701,
+            98
+          ],
+          [
+            24,
+            1443
+          ]
+        ],
+        "pred_distribution": {
+          "0": 725,
+          "1": 1541
+        },
+        "loss": 0.227285
+      },
+      "pure_train_sec": 194.2298
+    },
+    {
+      "exp_id": "O1-IndoBERT",
+      "seed": 100,
+      "train_samples": 2000,
+      "best_epoch": 4,
+      "val_macro_f1": 94.9515,
+      "test_metrics": {
+        "accuracy": 94.8808,
+        "macro_f1": 94.3968,
+        "weighted_f1": 94.8823,
+        "per_class": {
+          "negative_0": {
+            "precision": 92.6342,
+            "recall": 92.8661,
+            "f1": 92.75,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 96.1092,
+            "recall": 95.9782,
+            "f1": 96.0437,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            742,
+            57
+          ],
+          [
+            59,
+            1408
+          ]
+        ],
+        "pred_distribution": {
+          "0": 801,
+          "1": 1465
+        },
+        "loss": 0.276291
+      },
+      "pure_train_sec": 190.7746
+    },
+    {
+      "exp_id": "O1-IndoBERT",
+      "seed": 2026,
+      "train_samples": 2000,
+      "best_epoch": 3,
+      "val_macro_f1": 95.5276,
+      "test_metrics": {
+        "accuracy": 95.0574,
+        "macro_f1": 94.6289,
+        "weighted_f1": 95.0761,
+        "per_class": {
+          "negative_0": {
+            "precision": 91.5357,
+            "recall": 94.7434,
+            "f1": 93.1119,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 97.0813,
+            "recall": 95.2284,
+            "f1": 96.1459,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            757,
+            42
+          ],
+          [
+            70,
+            1397
+          ]
+        ],
+        "pred_distribution": {
+          "0": 827,
+          "1": 1439
+        },
+        "loss": 0.207476
+      },
+      "pure_train_sec": 225.9233
+    }
+  ]
+}

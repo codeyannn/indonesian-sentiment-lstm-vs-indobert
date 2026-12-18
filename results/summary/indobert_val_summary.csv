@@ -1,0 +1,9 @@
+exp_id,tier,description,n_seeds,val_macro_f1_mean,val_macro_f1_std,val_accuracy_mean,val_accuracy_std,avg_best_epoch,avg_convergence_epoch_95pct,avg_generalization_gap_loss,avg_train_sec,max_peak_alloc_mb,max_peak_reserved_mb,total_params,train_truncation_pct
+B0,core,Baseline IndoBERT,3,95.7814,0.1053,96.1131,0.0884,4,1,0.1858,697.84,2543.43,2742.0,124442882,0.01
+B-LR1,core,Low learning rate 1e-5,3,96.0726,0.2565,96.3781,0.2337,3.33,1,0.1449,865.65,2543.43,2742.0,124442882,0.01
+B-LR2,core,Higher learning rate 5e-5,1,95.6676,0.0,96.0247,0.0,3,1,0.1481,712.01,2543.43,2742.0,124442882,0.01
+B-LR3,core,Excessive learning rate 1e-4,1,94.1714,0.0,94.6113,0.0,2,1,0.124,687.47,2543.43,2742.0,124442882,0.01
+B-ML1,core,Truncation max_len 32,1,94.2393,0.0,94.6996,0.0,1,1,0.044,539.45,2394.11,2652.0,124442882,54.52
+B-ML2,core,Truncation max_len 64,1,95.0735,0.0,95.4947,0.0,2,1,0.1223,621.57,2399.53,2704.0,124442882,18.5
+B-WD1,secondary,No weight decay 0.0,3,96.103,0.2202,96.4075,0.1839,3.67,1,0.1566,650.11,2543.43,2742.0,124442882,0.01
+B-WD2,secondary,High weight decay 0.1,3,96.0513,0.14,96.3486,0.1349,4.67,1,0.2215,701.32,2543.43,2742.0,124442882,0.01

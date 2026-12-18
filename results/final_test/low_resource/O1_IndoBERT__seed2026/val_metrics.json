@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T15:44:20.128965+00:00",
+  "exp_id": "O1-IndoBERT",
+  "seed": 2026,
+  "model_type": "indobert",
+  "best_epoch": 3,
+  "convergence_epoch_95pct": 1,
+  "generalization_gap_loss": 0.205898,
+  "best_ckpt_train_loss_eval": 0.006379,
+  "val_metrics": {
+    "accuracy": 95.8481,
+    "macro_f1": 95.5276,
+    "weighted_f1": 95.8597,
+    "per_class": {
+      "negative_0": {
+        "precision": 93.0952,
+        "recall": 95.599,
+        "f1": 94.3305,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 97.4719,
+        "recall": 95.9889,
+        "f1": 96.7247,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        391,
+        18
+      ],
+      [
+        29,
+        694
+      ]
+    ],
+    "pred_distribution": {
+      "0": 420,
+      "1": 712
+    },
+    "loss": 0.212277
+  },
+  "model_complexity": {
+    "total_params": 124442882,
+    "trainable_params": 124442882,
+    "checkpoint_size_mb": 474.791
+  }
+}

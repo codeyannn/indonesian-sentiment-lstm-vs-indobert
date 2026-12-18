@@ -1,0 +1,52 @@
+{
+  "seeds": [42, 100, 2026],
+  "lstm_baseline": {
+    "exp_id": "L0",
+    "max_len": 64,
+    "embed_dim": 100,
+    "hidden_dim": 128,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "epochs": 20,
+    "min_freq": 2,
+    "max_grad_norm": 1.0
+  },
+  "lstm_experiments": [
+    {"exp_id": "L0", "tier": "core", "description": "Baseline LSTM", "overrides": {}},
+    {"exp_id": "L-LR1", "tier": "core", "description": "Low learning rate 1e-4", "overrides": {"learning_rate": 0.0001}},
+    {"exp_id": "L-LR2", "tier": "core", "description": "High learning rate 1e-2", "overrides": {"learning_rate": 0.01}},
+    {"exp_id": "L-BS1", "tier": "core", "description": "Small batch size 16", "overrides": {"batch_size": 16}},
+    {"exp_id": "L-BS2", "tier": "core", "description": "Large batch size 128", "overrides": {"batch_size": 128}},
+    {"exp_id": "L-DO1", "tier": "core", "description": "No dropout 0.0", "overrides": {"dropout": 0.0}},
+    {"exp_id": "L-DO2", "tier": "core", "description": "High dropout 0.5", "overrides": {"dropout": 0.5}},
+    {"exp_id": "L-HD1", "tier": "core", "description": "Small hidden dim 64", "overrides": {"hidden_dim": 64}},
+    {"exp_id": "L-HD2", "tier": "core", "description": "Large hidden dim 256", "overrides": {"hidden_dim": 256}},
+    {"exp_id": "L-SL1", "tier": "core", "description": "Truncation max_len 16", "overrides": {"max_len": 16}},
+    {"exp_id": "L-SL2", "tier": "core", "description": "Truncation max_len 32", "overrides": {"max_len": 32}},
+    {"exp_id": "L-ED1", "tier": "secondary", "description": "Small embedding dim 50", "overrides": {"embed_dim": 50}},
+    {"exp_id": "L-ED2", "tier": "secondary", "description": "Large embedding dim 200", "overrides": {"embed_dim": 200}}
+  ],
+  "indobert_baseline": {
+    "exp_id": "B0",
+    "model_name": "indobenchmark/indobert-base-p1",
+    "max_len": 128,
+    "learning_rate": 2e-5,
+    "physical_batch_size": 8,
+    "grad_accum": 2,
+    "weight_decay": 0.01,
+    "epochs": 5,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0
+  },
+  "indobert_experiments": [
+    {"exp_id": "B0", "tier": "core", "seeds": [42, 100, 2026], "description": "Baseline IndoBERT", "overrides": {}},
+    {"exp_id": "B-LR1", "tier": "core", "seeds": [42], "description": "Low learning rate 1e-5", "overrides": {"learning_rate": 1e-5}},
+    {"exp_id": "B-LR2", "tier": "core", "seeds": [42], "description": "Higher learning rate 5e-5", "overrides": {"learning_rate": 5e-5}},
+    {"exp_id": "B-LR3", "tier": "core", "seeds": [42], "description": "Excessive learning rate 1e-4", "overrides": {"learning_rate": 1e-4}},
+    {"exp_id": "B-ML1", "tier": "core", "seeds": [42], "description": "Truncation max_len 32", "overrides": {"max_len": 32}},
+    {"exp_id": "B-ML2", "tier": "core", "seeds": [42], "description": "Truncation max_len 64", "overrides": {"max_len": 64}},
+    {"exp_id": "B-WD1", "tier": "secondary", "seeds": [42], "description": "No weight decay 0.0", "overrides": {"weight_decay": 0.0}},
+    {"exp_id": "B-WD2", "tier": "secondary", "seeds": [42], "description": "High weight decay 0.1", "overrides": {"weight_decay": 0.1}}
+  ]
+}

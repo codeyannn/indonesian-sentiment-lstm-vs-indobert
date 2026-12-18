@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-11-16T10:02:54.837720+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "datasets": "5.1.0",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.10.9",
+    "seaborn": "0.13.2"
+  },
+  "gpu": {
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 2050",
+    "compute_capability": "8.6",
+    "total_vram_gb": 4.0,
+    "torch_cuda_version": "12.8",
+    "cudnn_version": 91900,
+    "bf16_supported": true,
+    "fp16_supported": true,
+    "nvml_snapshot": {
+      "nvml_vram_used_mb": 908.09,
+      "nvml_vram_free_mb": 3187.91,
+      "nvml_vram_total_mb": 4096.0,
+      "gpu_util_pct": 7,
+      "gpu_temp_c": 49
+    }
+  },
+  "system_ram": {
+    "total_gb": 11.78,
+    "available_gb": 2.06
+  },
+  "process_ram_mb": 690.22,
+  "dataset_sha256": {
+    "train.csv": "fbcd500fac0bcca57f5877e935d13ce122cf855dd90b786c9db005d796501e78",
+    "dev.csv": "be1ce42f8e9ed4e95d77b9b66a1e6d9e536b4379a70708590b9ffb578895a48d",
+    "test.csv": "e82137a666967f2b73aa55ad9de3ad2178c7419995e374d5d287edd15bbbfcaa"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-11-16T12:20:38.149842+00:00",
+  "physical_batch_size": 8,
+  "grad_accum": 2,
+  "effective_batch_size": 16,
+  "n_samples": 800,
+  "optimizer_steps": 50,
+  "max_len": 128,
+  "amp_dtype": "torch.bfloat16",
+  "nvml_start": {
+    "nvml_vram_used_mb": 645.74,
+    "nvml_vram_free_mb": 3450.26,
+    "nvml_vram_total_mb": 4096.0,
+    "gpu_util_pct": 2,
+    "gpu_temp_c": 54
+  },
+  "status": "OK",
+  "total_elapsed_sec": 13.8068,
+  "sec_per_optimizer_step": 0.2761,
+  "samples_per_sec": 57.94,
+  "peak_torch_allocated_mb": 2451.75,
+  "peak_torch_reserved_mb": 2722.0,
+  "nvml_end": {
+    "nvml_vram_used_mb": 3484.3,
+    "nvml_vram_free_mb": 611.7,
+    "nvml_vram_total_mb": 4096.0,
+    "gpu_util_pct": 100,
+    "gpu_temp_c": 60
+  },
+  "process_ram_mb": 1883.23
+}

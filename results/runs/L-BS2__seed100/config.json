@@ -1,0 +1,20 @@
+{
+  "exp_id": "L-BS2",
+  "max_len": 64,
+  "embed_dim": 100,
+  "hidden_dim": 128,
+  "dropout": 0.3,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "epochs": 20,
+  "min_freq": 2,
+  "max_grad_norm": 1.0,
+  "tier": "core",
+  "seed": 100,
+  "vocab_size": 7127,
+  "steps_per_epoch": 62,
+  "total_optimizer_steps": 1240,
+  "train_truncation_pct": 4.05,
+  "val_truncation_pct": 3.89,
+  "device": "cuda"
+}

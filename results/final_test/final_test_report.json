@@ -1,0 +1,934 @@
+{
+  "timestamp_utc": "2026-11-16T15:30:28.449340+00:00",
+  "l_best_id": "L-LR2",
+  "b_best_id": "B-WD1",
+  "methodological_note": "B-WD1, B-LR1, and B-WD2 are statistically tied on dev.csv; B-WD1 selected strictly by highest 3-seed validation Macro F1 mean.",
+  "test_samples": 2266,
+  "lstm_best": {
+    "per_seed": {
+      "42": {
+        "accuracy": 92.0124,
+        "macro_f1": 91.0385,
+        "weighted_f1": 91.9094,
+        "per_class": {
+          "negative_0": {
+            "precision": 92.9167,
+            "recall": 83.7297,
+            "f1": 88.0843,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 91.5912,
+            "recall": 96.5235,
+            "f1": 93.9927,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            669,
+            130
+          ],
+          [
+            51,
+            1416
+          ]
+        ],
+        "pred_distribution": {
+          "0": 720,
+          "1": 1546
+        },
+        "loss": 0.309762
+      },
+      "100": {
+        "accuracy": 91.3504,
+        "macro_f1": 90.3488,
+        "weighted_f1": 91.2653,
+        "per_class": {
+          "negative_0": {
+            "precision": 90.9091,
+            "recall": 83.8548,
+            "f1": 87.2396,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 91.5631,
+            "recall": 95.4329,
+            "f1": 93.4579,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            670,
+            129
+          ],
+          [
+            67,
+            1400
+          ]
+        ],
+        "pred_distribution": {
+          "0": 737,
+          "1": 1529
+        },
+        "loss": 0.437927
+      },
+      "2026": {
+        "accuracy": 92.4095,
+        "macro_f1": 91.5781,
+        "weighted_f1": 92.3581,
+        "per_class": {
+          "negative_0": {
+            "precision": 91.5232,
+            "recall": 86.4831,
+            "f1": 88.9318,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 92.8524,
+            "recall": 95.6374,
+            "f1": 94.2243,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            691,
+            108
+          ],
+          [
+            64,
+            1403
+          ]
+        ],
+        "pred_distribution": {
+          "0": 755,
+          "1": 1511
+        },
+        "loss": 0.25882
+      }
+    },
+    "macro_f1_mean": 90.9885,
+    "macro_f1_std": 0.6162,
+    "accuracy_mean": 91.9241,
+    "accuracy_std": 0.535,
+    "weighted_f1_mean": 91.8443,
+    "weighted_f1_std": 0.5493
+  },
+  "indobert_best": {
+    "per_seed": {
+      "42": {
+        "accuracy": 95.6752,
+        "macro_f1": 95.2609,
+        "weighted_f1": 95.674,
+        "per_class": {
+          "negative_0": {
+            "precision": 93.9774,
+            "recall": 93.7422,
+            "f1": 93.8596,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 96.5963,
+            "recall": 96.728,
+            "f1": 96.6621,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            749,
+            50
+          ],
+          [
+            48,
+            1419
+          ]
+        ],
+        "pred_distribution": {
+          "0": 797,
+          "1": 1469
+        },
+        "loss": 0.271302
+      },
+      "100": {
+        "accuracy": 95.3222,
+        "macro_f1": 94.8592,
+        "weighted_f1": 95.314,
+        "per_class": {
+          "negative_0": {
+            "precision": 94.028,
+            "recall": 92.6158,
+            "f1": 93.3165,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 96.0108,
+            "recall": 96.7962,
+            "f1": 96.4019,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            740,
+            59
+          ],
+          [
+            47,
+            1420
+          ]
+        ],
+        "pred_distribution": {
+          "0": 787,
+          "1": 1479
+        },
+        "loss": 0.280464
+      },
+      "2026": {
+        "accuracy": 95.3663,
+        "macro_f1": 94.8912,
+        "weighted_f1": 95.3505,
+        "per_class": {
+          "negative_0": {
+            "precision": 94.7165,
+            "recall": 91.99,
+            "f1": 93.3333,
+            "support": 799
+          },
+          "positive_1": {
+            "precision": 95.7047,
+            "recall": 97.2052,
+            "f1": 96.4491,
+            "support": 1467
+          }
+        },
+        "confusion_matrix": [
+          [
+            735,
+            64
+          ],
+          [
+            41,
+            1426
+          ]
+        ],
+        "pred_distribution": {
+          "0": 776,
+          "1": 1490
+        },
+        "loss": 0.139233
+      }
+    },
+    "macro_f1_mean": 95.0038,
+    "macro_f1_std": 0.2233,
+    "accuracy_mean": 95.4546,
+    "accuracy_std": 0.1923,
+    "weighted_f1_mean": 95.4462,
+    "weighted_f1_std": 0.1982
+  },
+  "lstm_ensemble_3seed": {
+    "accuracy": 92.7184,
+    "macro_f1": 91.8466,
+    "weighted_f1": 92.6326,
+    "per_class": {
+      "negative_0": {
+        "precision": 93.6639,
+        "recall": 85.1064,
+        "f1": 89.1803,
+        "support": 799
+      },
+      "positive_1": {
+        "precision": 92.2727,
+        "recall": 96.8643,
+        "f1": 94.5128,
+        "support": 1467
+      }
+    },
+    "confusion_matrix": [
+      [
+        680,
+        119
+      ],
+      [
+        46,
+        1421
+      ]
+    ],
+    "pred_distribution": {
+      "0": 726,
+      "1": 1540
+    }
+  },
+  "indobert_ensemble_3seed": {
+    "accuracy": 95.8076,
+    "macro_f1": 95.3967,
+    "weighted_f1": 95.8021,
+    "per_class": {
+      "negative_0": {
+        "precision": 94.557,
+        "recall": 93.4919,
+        "f1": 94.0214,
+        "support": 799
+      },
+      "positive_1": {
+        "precision": 96.477,
+        "recall": 97.0688,
+        "f1": 96.772,
+        "support": 1467
+      }
+    },
+    "confusion_matrix": [
+      [
+        747,
+        52
+      ],
+      [
+        43,
+        1424
+      ]
+    ],
+    "pred_distribution": {
+      "0": 790,
+      "1": 1476
+    }
+  },
+  "paired_statistical_tests": {
+    "per_seed": {
+      "42": {
+        "paired_bootstrap": {
+          "model_a_macro_f1": 91.0385,
+          "model_b_macro_f1": 95.2609,
+          "observed_diff_b_minus_a": 4.2224,
+          "ci_95_low": 2.9861,
+          "ci_95_high": 5.379,
+          "statistically_different": true,
+          "n_bootstrap": 2000
+        },
+        "mcnemar": {
+          "n11_both_correct": 2045,
+          "n00_both_wrong": 58,
+          "n10_b_correct_a_wrong": 123,
+          "n01_a_correct_b_wrong": 40,
+          "discordant_total": 163,
+          "chi2_statistic": 41.2515,
+          "p_value": 1.338467814125585e-10,
+          "method": "edwards_continuity_corrected_chi2"
+        }
+      },
+      "100": {
+        "paired_bootstrap": {
+          "model_a_macro_f1": 90.3488,
+          "model_b_macro_f1": 94.8592,
+          "observed_diff_b_minus_a": 4.5104,
+          "ci_95_low": 3.1834,
+          "ci_95_high": 5.7712,
+          "statistically_different": true,
+          "n_bootstrap": 2000
+        },
+        "mcnemar": {
+          "n11_both_correct": 2023,
+          "n00_both_wrong": 59,
+          "n10_b_correct_a_wrong": 137,
+          "n01_a_correct_b_wrong": 47,
+          "discordant_total": 184,
+          "chi2_statistic": 43.0489,
+          "p_value": 5.3388270414820006e-11,
+          "method": "edwards_continuity_corrected_chi2"
+        }
+      },
+      "2026": {
+        "paired_bootstrap": {
+          "model_a_macro_f1": 91.5781,
+          "model_b_macro_f1": 94.8912,
+          "observed_diff_b_minus_a": 3.3132,
+          "ci_95_low": 2.078,
+          "ci_95_high": 4.5729,
+          "statistically_different": true,
+          "n_bootstrap": 2000
+        },
+        "mcnemar": {
+          "n11_both_correct": 2051,
+          "n00_both_wrong": 62,
+          "n10_b_correct_a_wrong": 110,
+          "n01_a_correct_b_wrong": 43,
+          "discordant_total": 153,
+          "chi2_statistic": 28.4706,
+          "p_value": 9.513272854356274e-08,
+          "method": "edwards_continuity_corrected_chi2"
+        }
+      }
+    },
+    "ensemble_3seed": {
+      "paired_bootstrap": {
+        "model_a_macro_f1": 91.8466,
+        "model_b_macro_f1": 95.3967,
+        "observed_diff_b_minus_a": 3.5501,
+        "ci_95_low": 2.411,
+        "ci_95_high": 4.6674,
+        "statistically_different": true,
+        "n_bootstrap": 2000
+      },
+      "mcnemar": {
+        "n11_both_correct": 2063,
+        "n00_both_wrong": 57,
+        "n10_b_correct_a_wrong": 108,
+        "n01_a_correct_b_wrong": 38,
+        "discordant_total": 146,
+        "chi2_statistic": 32.6096,
+        "p_value": 1.1265755868375181e-08,
+        "method": "edwards_continuity_corrected_chi2"
+      }
+    }
+  },
+  "subgroup_negation_analysis": {
+    "negation_count": 965,
+    "non_negation_count": 1301,
+    "lstm_ens_negation": {
+      "accuracy": 90.9845,
+      "macro_f1": 90.7095,
+      "weighted_f1": 90.9298,
+      "per_class": {
+        "negative_0": {
+          "precision": 92.9504,
+          "recall": 85.5769,
+          "f1": 89.1114,
+          "support": 416
+        },
+        "positive_1": {
+          "precision": 89.6907,
+          "recall": 95.082,
+          "f1": 92.3077,
+          "support": 549
+        }
+      },
+      "confusion_matrix": [
+        [
+          356,
+          60
+        ],
+        [
+          27,
+          522
+        ]
+      ],
+      "pred_distribution": {
+        "0": 383,
+        "1": 582
+      }
+    },
+    "bert_ens_negation": {
+      "accuracy": 93.057,
+      "macro_f1": 92.9246,
+      "weighted_f1": 93.058,
+      "per_class": {
+        "negative_0": {
+          "precision": 91.8465,
+          "recall": 92.0673,
+          "f1": 91.9568,
+          "support": 416
+        },
+        "positive_1": {
+          "precision": 93.9781,
+          "recall": 93.8069,
+          "f1": 93.8924,
+          "support": 549
+        }
+      },
+      "confusion_matrix": [
+        [
+          383,
+          33
+        ],
+        [
+          34,
+          515
+        ]
+      ],
+      "pred_distribution": {
+        "0": 417,
+        "1": 548
+      }
+    },
+    "lstm_ens_non_negation": {
+      "accuracy": 94.0046,
+      "macro_f1": 92.5492,
+      "weighted_f1": 93.9034,
+      "per_class": {
+        "negative_0": {
+          "precision": 94.4606,
+          "recall": 84.5953,
+          "f1": 89.2562,
+          "support": 383
+        },
+        "positive_1": {
+          "precision": 93.8413,
+          "recall": 97.9303,
+          "f1": 95.8422,
+          "support": 918
+        }
+      },
+      "confusion_matrix": [
+        [
+          324,
+          59
+        ],
+        [
+          19,
+          899
+        ]
+      ],
+      "pred_distribution": {
+        "0": 343,
+        "1": 958
+      }
+    },
+    "bert_ens_non_negation": {
+      "accuracy": 97.8478,
+      "macro_f1": 97.3898,
+      "weighted_f1": 97.8394,
+      "per_class": {
+        "negative_0": {
+          "precision": 97.5871,
+          "recall": 95.0392,
+          "f1": 96.2963,
+          "support": 383
+        },
+        "positive_1": {
+          "precision": 97.9526,
+          "recall": 99.0196,
+          "f1": 98.4832,
+          "support": 918
+        }
+      },
+      "confusion_matrix": [
+        [
+          364,
+          19
+        ],
+        [
+          9,
+          909
+        ]
+      ],
+      "pred_distribution": {
+        "0": 373,
+        "1": 928
+      }
+    }
+  },
+  "error_examples": {
+    "n10_bert_right_lstm_wrong_total": 108,
+    "n01_lstm_right_bert_wrong_total": 38,
+    "n00_both_wrong_total": 57,
+    "sample_n10_negation": [
+      {
+        "id": 16,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.7604,
+        "bert_pred": 0,
+        "bert_prob1": 0.0505,
+        "has_negation": true,
+        "text": "pas datang ke sana suasana kurang baik , lebih mirip suasana warung ayam goreng kaki lima daripada restoran ayam goreng , kecuali tempat nya yang ini luas . pas datang makanan semua normal , sampai datang tahu nya . ternyata sudah asam tapi mereka goreng kembali , saya bersama keluarga pada saat itu dan keluarga komplain karena saya bawa ke situ , sambal nya juga agak asam ."
+      },
+      {
+        "id": 47,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.662,
+        "bert_pred": 0,
+        "bert_prob1": 0.0023,
+        "has_negation": true,
+        "text": "ini sebenarnya tantangan untuk komikus indonesia . hajar balik cuy . tidak usah pada bawa perasaan gitulah . hanya komik saja kok ."
+      },
+      {
+        "id": 65,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.2945,
+        "bert_pred": 1,
+        "bert_prob1": 0.9019,
+        "has_negation": true,
+        "text": "sepatu nike yang aku beli online jelek sekali tapi aku tidak marah dan tetap memakai nya"
+      },
+      {
+        "id": 78,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.4648,
+        "bert_pred": 1,
+        "bert_prob1": 0.9986,
+        "has_negation": true,
+        "text": "pesan bigul special , pork ribs , dan bakso goreng nya , mantap semua , mau cek ! untuk rejuvenate water nya kurang berasa lemon nya . harga termasuk tidak mahal , dan dikasih voucher juga untuk dicoba resto kambing guling nya . sepertinya koki nya orang bali ya , tema dan makanan nya makanan barat ."
+      },
+      {
+        "id": 79,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.5323,
+        "bert_pred": 0,
+        "bert_prob1": 0.0277,
+        "has_negation": true,
+        "text": "saya mencoba makan di tempat ini karena melihat ulasan dari orang-orang yang merekomendasikan tempat ini . namun setelah saya coba rasa bebek nya biasa saja , tidak segar , dan rasa pedas nya pun tidak terlalu istimewa ."
+      },
+      {
+        "id": 92,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9892,
+        "bert_pred": 0,
+        "bert_prob1": 0.0336,
+        "has_negation": true,
+        "text": "untuk usaha yang dikeluarkan ke tempat ini hasil nya biasa-biasa saja . yang mengecewakan adalah kualitas makanan nya . makanan hanya sekedar masak saja . untuk kelas kuliner bandung yang enak-enak , ini mengecewakan . pemandangan yang cukup bagus , hanya area nya tidak terlalu besar . ada karcis masuk per orang 10.000 dan mobil 15.000 ."
+      },
+      {
+        "id": 93,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.5478,
+        "bert_pred": 0,
+        "bert_prob1": 0.0005,
+        "has_negation": true,
+        "text": "tidak sehat"
+      },
+      {
+        "id": 227,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.3463,
+        "bert_pred": 1,
+        "bert_prob1": 0.8911,
+        "has_negation": true,
+        "text": "awal agustus 2016 saya cari restoran di sukajadi ini karena kebetulan lewat dekat situ dan ingin makan , tapi bolak-balik jalan sukajadi dari cemara sampai belokan taman pertigaan yang ada halte tetap tidak dapat menemukan restoran ini . kalau untuk di cost lainnya di bandung saya kasih nilai rata-rata , tapi slogan harga kaki lima nya sepertinya perlu diperbaiki karena sudah tidak murah seperti dulu . lanjutan"
+      },
+      {
+        "id": 328,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.3131,
+        "bert_pred": 1,
+        "bert_prob1": 0.9048,
+        "has_negation": true,
+        "text": "suasana resto sangat sederhana , dibuat selayaknya sebuah rumah sunda . ada meja dengan bangku kayu sederhana maupun lesehan tanpa meja . resto tidak beri ac mungkin karena udara bandung yang sejuk tidak membuat resto tes panas / gerah . parkir sangat terbatas dengan jukir yang tidak berpengalaman sehingga membuat saya menyerempet mobil sebelah . antrean tidak begitu panjang saat kami datang pakai 12 untuk makan ."
+      },
+      {
+        "id": 428,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.6449,
+        "bert_pred": 0,
+        "bert_prob1": 0.2292,
+        "has_negation": true,
+        "text": "sebenarnya tidak rekomendasi sih , itu bikin daya tahan baterai berkurang . aku pernah menonton video yang menjelaskan kalau sebenarnya lebih baik dan lebih disarankan kalau baterai handphone tidak dinas sampai penuh malah , cukup sampai 80 - 90 %"
+      }
+    ],
+    "sample_n10_general": [
+      {
+        "id": 2,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.4457,
+        "bert_pred": 1,
+        "bert_prob1": 0.8304,
+        "has_negation": false,
+        "text": "semua perempuan suka dikasih bunga atau puisi sama pacar nya ."
+      },
+      {
+        "id": 16,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.7604,
+        "bert_pred": 0,
+        "bert_prob1": 0.0505,
+        "has_negation": true,
+        "text": "pas datang ke sana suasana kurang baik , lebih mirip suasana warung ayam goreng kaki lima daripada restoran ayam goreng , kecuali tempat nya yang ini luas . pas datang makanan semua normal , sampai datang tahu nya . ternyata sudah asam tapi mereka goreng kembali , saya bersama keluarga pada saat itu dan keluarga komplain karena saya bawa ke situ , sambal nya juga agak asam ."
+      },
+      {
+        "id": 47,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.662,
+        "bert_pred": 0,
+        "bert_prob1": 0.0023,
+        "has_negation": true,
+        "text": "ini sebenarnya tantangan untuk komikus indonesia . hajar balik cuy . tidak usah pada bawa perasaan gitulah . hanya komik saja kok ."
+      },
+      {
+        "id": 57,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.6568,
+        "bert_pred": 0,
+        "bert_prob1": 0.0437,
+        "has_negation": false,
+        "text": "untuk restoran ini bisa dikatakan cepat saji . hampir di setiap mal , area wisata dan rest area ada . makana nya variatif , banyak pilihan dan rasa lumayan . tetapi yang saya kecewa oleh resto ini penyajian nya yang lama . entah kita pesan minum saja pun lama disajikan nya ."
+      },
+      {
+        "id": 65,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.2945,
+        "bert_pred": 1,
+        "bert_prob1": 0.9019,
+        "has_negation": true,
+        "text": "sepatu nike yang aku beli online jelek sekali tapi aku tidak marah dan tetap memakai nya"
+      },
+      {
+        "id": 78,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.4648,
+        "bert_pred": 1,
+        "bert_prob1": 0.9986,
+        "has_negation": true,
+        "text": "pesan bigul special , pork ribs , dan bakso goreng nya , mantap semua , mau cek ! untuk rejuvenate water nya kurang berasa lemon nya . harga termasuk tidak mahal , dan dikasih voucher juga untuk dicoba resto kambing guling nya . sepertinya koki nya orang bali ya , tema dan makanan nya makanan barat ."
+      },
+      {
+        "id": 79,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.5323,
+        "bert_pred": 0,
+        "bert_prob1": 0.0277,
+        "has_negation": true,
+        "text": "saya mencoba makan di tempat ini karena melihat ulasan dari orang-orang yang merekomendasikan tempat ini . namun setelah saya coba rasa bebek nya biasa saja , tidak segar , dan rasa pedas nya pun tidak terlalu istimewa ."
+      },
+      {
+        "id": 92,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9892,
+        "bert_pred": 0,
+        "bert_prob1": 0.0336,
+        "has_negation": true,
+        "text": "untuk usaha yang dikeluarkan ke tempat ini hasil nya biasa-biasa saja . yang mengecewakan adalah kualitas makanan nya . makanan hanya sekedar masak saja . untuk kelas kuliner bandung yang enak-enak , ini mengecewakan . pemandangan yang cukup bagus , hanya area nya tidak terlalu besar . ada karcis masuk per orang 10.000 dan mobil 15.000 ."
+      },
+      {
+        "id": 93,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.5478,
+        "bert_pred": 0,
+        "bert_prob1": 0.0005,
+        "has_negation": true,
+        "text": "tidak sehat"
+      },
+      {
+        "id": 126,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.8089,
+        "bert_pred": 0,
+        "bert_prob1": 0.008,
+        "has_negation": false,
+        "text": "melihat komen nya 90 % negatif jadi pikir-pikir buat mencari tiket kereta di sini . mending aplikasi yang lain saja yang sudah terbukti bagus bertahun-bertahun ."
+      }
+    ],
+    "sample_n01_general": [
+      {
+        "id": 101,
+        "y_true": 0,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.1165,
+        "bert_pred": 1,
+        "bert_prob1": 0.987,
+        "has_negation": false,
+        "text": "kalau sudah akting begini , pertanda sudah dekat pilpres . akting nya memang keren hanya untuk pencitraan ."
+      },
+      {
+        "id": 201,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.721,
+        "bert_pred": 0,
+        "bert_prob1": 0.3598,
+        "has_negation": true,
+        "text": "ini berdasarkan pengalaman terakhir aku ke sana ya . minggu lalu , aku pesan pollo al pomodoro , dan entah pasta atau daging ayam nya itu berasa kulkas banget , jadi kurang segar ."
+      },
+      {
+        "id": 340,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.913,
+        "bert_pred": 0,
+        "bert_prob1": 0.3103,
+        "has_negation": true,
+        "text": "terkadang bingung dengan mereka yang sering menghina jokowi . saya sebagai orang yang tidak pernah benci beliau jelas saja bingung kepada mereka . atas dasar apa mereka seperti itu ? selagi sebenarnya jokowi selalu bekerja untuk membangun indonesia ."
+      },
+      {
+        "id": 364,
+        "y_true": 0,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.3491,
+        "bert_pred": 1,
+        "bert_prob1": 0.8,
+        "has_negation": true,
+        "text": "nyobain es durian ndeso dan serabi durian keju , untuk rasanya masih kalah banyak , rasa duren nya kurang enak dan tidak manis , es duren nya kebanyakan es batu , serta kualitas duren nya kurang , kalau menurut saya berlebihan harga untuk apa yang disajikan dengan apa yang harus saya bayar , think twice to be there lagi"
+      },
+      {
+        "id": 380,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.986,
+        "bert_pred": 0,
+        "bert_prob1": 0.0846,
+        "has_negation": true,
+        "text": "saya mengunjungi porto untuk makan malam bersama teman . mengenai desain adan suasana kafe memang menarik , rapi , bagus . ya nama nya juga bandung , interior kafe pasti pada unik-unik dan apik . saya memesan chciken steak yang sebenarnya saya lupa namanaya . porsi nya gede dan penampilan makanan nya ditata cukup bagus . namun , rasanya sangat biasa saja , bland . ayam nya tebal dan terasa keras dan kering sekali . tidak ada yang istimewa ."
+      },
+      {
+        "id": 604,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.7171,
+        "bert_pred": 0,
+        "bert_prob1": 0.0271,
+        "has_negation": true,
+        "text": "pengunjung nya lumayan ramai , kalau biasa makan di rumah makan padang lupakan kebiasaan sembarang ambil . karena di sini semua dihitung dan anda akan merasakan harga yang tergolong mahal . satu item nya disajikan banyak , seperti pesan ikan teri untuk pendamping lauk utama di sini akan disajikan banyak , kalau untuk sendiri tidak bakal habis . bagi penulis tergolong mahal dibanding tempat lain di bandung . tidak direkomendasikan ."
+      },
+      {
+        "id": 619,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9141,
+        "bert_pred": 0,
+        "bert_prob1": 0.4198,
+        "has_negation": false,
+        "text": "pvj adalah salah satu mal tinggi - end dengan penyewa yang cukup lengkap dan beragam . saya cukup puas jika berkunjung ke sini karena cukup banyak pilihan nya . mungkin akan lebih bagus jika ada food court . mal ini menurut saya jelek operasional nya , contoh nya , tempat parkir yang sering berubah-ubah , kadang maintenance nya jelek sehingga terlihat kumuh ."
+      },
+      {
+        "id": 674,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.694,
+        "bert_pred": 0,
+        "bert_prob1": 0.0605,
+        "has_negation": true,
+        "text": "waktu itu , saya pesan nasi goreng dan es green tea . nasi goreng nya rasanya oke , yang bikin tidak suka itu es green tea nya , seperti air gula warna hijau . jangan pesan itu ya kalau ke sini"
+      },
+      {
+        "id": 726,
+        "y_true": 1,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.6488,
+        "bert_pred": 0,
+        "bert_prob1": 0.0099,
+        "has_negation": true,
+        "text": "makanan di sini benar-benar tidak sesuai lidah saya dengan harga yang tidak setimpal sih menurut saya . cuma mungkin bisa cocok dengan lidah visitor lain . tidak tahu juga sih . menu nya makanan barat ."
+      },
+      {
+        "id": 816,
+        "y_true": 0,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.1763,
+        "bert_pred": 1,
+        "bert_prob1": 0.69,
+        "has_negation": false,
+        "text": "segel rapi walau kotak sedikit penyok"
+      }
+    ],
+    "sample_n00_general": [
+      {
+        "id": 6,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.8834,
+        "bert_pred": 1,
+        "bert_prob1": 0.5685,
+        "has_negation": false,
+        "text": "saya sangat setuju dengan perpecahan indonesia . indonesia lebih baik dibagi menjadi dua saja ."
+      },
+      {
+        "id": 18,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9941,
+        "bert_pred": 1,
+        "bert_prob1": 0.6575,
+        "has_negation": false,
+        "text": "yang ada cuma kebun selada saja , sudah diganti selada . pas datang lumayan sepi . masih mending di rumah stroberi kalau mau ketik stroberi ."
+      },
+      {
+        "id": 51,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9507,
+        "bert_pred": 1,
+        "bert_prob1": 0.8871,
+        "has_negation": true,
+        "text": "ini yang terkenal di bandung . kalau belum pernah bisa dicoba . rasanya jadi jadi saja . bisa memesan batagor campur batagor siomay . ada juga mie kocok , roti , ronde , dll. untuk rasa tidak ada yang spesial sih ."
+      },
+      {
+        "id": 214,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9984,
+        "bert_pred": 1,
+        "bert_prob1": 0.9947,
+        "has_negation": false,
+        "text": "rasa steak saus nya standard , sudah berbeda dengan suis butcher zaman dahulu . area parkir kecil , jadi agak sulit jika di jam-jam makan ."
+      },
+      {
+        "id": 406,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.3827,
+        "bert_pred": 0,
+        "bert_prob1": 0.0551,
+        "has_negation": true,
+        "text": "saya heran dengan orang yang mengatakan bahwa mereka sangat membenci jokowi . saya sama sekali tidak benci beliau karena saya tahu jokowi orang yang tulus ."
+      },
+      {
+        "id": 420,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.8774,
+        "bert_pred": 1,
+        "bert_prob1": 0.9972,
+        "has_negation": true,
+        "text": "dengan aneh asli di jalan . padjajaran , sudah familiar dengan keluarga saya sejak tahun 80 an . setelah lama tidak makan dengan aneh , saya ke sana tanggal 6 september . sungguh mengejutkan karena suguhan awal lalap sayur sambal yang umum disajikan di awal , tanpa dipesan lalap , sambal teh hangat , sangat umum disajikan oleh resto sunda , harus dibayar dengan harga sangat mahal"
+      },
+      {
+        "id": 476,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9993,
+        "bert_pred": 1,
+        "bert_prob1": 0.6255,
+        "has_negation": true,
+        "text": "restoran tidak begitu bagus . pelayanan biasa , tidak terlalu membantu . makanan sangat sedikit porsi nya dan sangat mahal . masih lebih bagus restoran di daerah atas . perbanyak promosi"
+      },
+      {
+        "id": 595,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9998,
+        "bert_pred": 1,
+        "bert_prob1": 0.9986,
+        "has_negation": true,
+        "text": "menyenangkan , makanan enak tapi ya pelayanan kurang , terlalu lama makanan yang dipesan , minuman juga enak enak"
+      },
+      {
+        "id": 719,
+        "y_true": 0,
+        "lstm_pred": 1,
+        "lstm_prob1": 0.9998,
+        "bert_pred": 1,
+        "bert_prob1": 0.9886,
+        "has_negation": true,
+        "text": "ini adalah tempat yang baik untuk para korban yang menunggu keluarga nya yang sedang asyik berbelanja . tetapi tidak untuk orang orang yang senang makanan yang enak . di bandung banyak sekali tempat makan yang jauh lebih enak dan harga nya jauh lebih murah . jadi bila anda memang menunggu keluarga yang sedang berbelanja ini adalah tempat yang sangat tepat . tetapi bila anda ingin menikmati makanan enak , jangan ke sini ."
+      },
+      {
+        "id": 751,
+        "y_true": 1,
+        "lstm_pred": 0,
+        "lstm_prob1": 0.268,
+        "bert_pred": 0,
+        "bert_prob1": 0.2195,
+        "has_negation": true,
+        "text": "entah kebetulan atau memang sampai nya selalu skitaran jam makan siang , tapi itulah yang terjadi setiap datang ke nasi bancakan . begitu melewati pintu masuk , langsung dihadapkan dengan natrian yang panjang untuk bisa mengambil makanan yang ada di dalam , belum lagi harus mencari tempat duduk yang pasti penuh . tetapi pelayan nya sigap , setelah bangku kosong langsung dibersihkan piring kotor nya ."
+      }
+    ]
+  }
+}

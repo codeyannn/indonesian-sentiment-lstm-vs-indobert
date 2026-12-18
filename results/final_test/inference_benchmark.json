@@ -1,0 +1,441 @@
+{
+  "timestamp_utc": "2026-11-16T16:25:46.315858+00:00",
+  "benchmark": [
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cuda",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0304,
+      "prep_only_ms_per_sample": 0.0134,
+      "model_only_sec": 0.1049,
+      "model_only_ms_per_sample": 0.0463,
+      "model_only_samples_per_sec": 21607.17,
+      "e2e_sec": 0.1514,
+      "e2e_ms_per_sample": 0.0668,
+      "e2e_samples_per_sec": 14968.89
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cuda",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0049,
+      "prep_only_ms_per_sample": 0.0245,
+      "model_only_sec": 0.2831,
+      "model_only_ms_per_sample": 1.4155,
+      "model_only_samples_per_sec": 706.47,
+      "e2e_sec": 0.308,
+      "e2e_ms_per_sample": 1.5398,
+      "e2e_samples_per_sec": 649.45
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cpu",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.0319,
+      "prep_only_ms_per_sample": 0.0141,
+      "model_only_sec": 0.2813,
+      "model_only_ms_per_sample": 0.1241,
+      "model_only_samples_per_sec": 8056.48,
+      "e2e_sec": 0.3314,
+      "e2e_ms_per_sample": 0.1463,
+      "e2e_samples_per_sec": 6836.99
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cpu",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.0041,
+      "prep_only_ms_per_sample": 0.0203,
+      "model_only_sec": 0.2243,
+      "model_only_ms_per_sample": 1.1215,
+      "model_only_samples_per_sec": 891.68,
+      "e2e_sec": 0.2435,
+      "e2e_ms_per_sample": 1.2173,
+      "e2e_samples_per_sec": 821.49
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cuda",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.1813,
+      "prep_only_ms_per_sample": 0.08,
+      "model_only_sec": 4.9118,
+      "model_only_ms_per_sample": 2.1676,
+      "model_only_samples_per_sec": 461.34,
+      "e2e_sec": 4.9423,
+      "e2e_ms_per_sample": 2.1811,
+      "e2e_samples_per_sec": 458.49
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cuda",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0465,
+      "prep_only_ms_per_sample": 0.2324,
+      "model_only_sec": 2.9961,
+      "model_only_ms_per_sample": 14.9807,
+      "model_only_samples_per_sec": 66.75,
+      "e2e_sec": 4.0884,
+      "e2e_ms_per_sample": 20.4422,
+      "e2e_samples_per_sec": 48.92
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cpu",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 3,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.1923,
+      "prep_only_ms_per_sample": 0.0849,
+      "model_only_sec": 123.4079,
+      "model_only_ms_per_sample": 54.4607,
+      "model_only_samples_per_sec": 18.36,
+      "e2e_sec": 120.9797,
+      "e2e_ms_per_sample": 53.3891,
+      "e2e_samples_per_sec": 18.73
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cpu",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.034,
+      "prep_only_ms_per_sample": 0.1701,
+      "model_only_sec": 8.4777,
+      "model_only_ms_per_sample": 42.3887,
+      "model_only_samples_per_sec": 23.59,
+      "e2e_sec": 8.6147,
+      "e2e_ms_per_sample": 43.0735,
+      "e2e_samples_per_sec": 23.22
+    }
+  ],
+  "detailed_repetitions": [
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cuda",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0304,
+      "prep_only_ms_per_sample": 0.0134,
+      "model_only_sec": 0.1049,
+      "model_only_ms_per_sample": 0.0463,
+      "model_only_samples_per_sec": 21607.17,
+      "e2e_sec": 0.1514,
+      "e2e_ms_per_sample": 0.0668,
+      "e2e_samples_per_sec": 14968.89,
+      "raw_prep_times_sec": [
+        0.02831,
+        0.03233,
+        0.03208,
+        0.03036,
+        0.02962
+      ],
+      "raw_model_only_times_sec": [
+        0.10245,
+        0.12462,
+        0.10487,
+        0.10842,
+        0.08655
+      ],
+      "raw_e2e_times_sec": [
+        0.15138,
+        0.14054,
+        0.16208,
+        0.16032,
+        0.12351
+      ]
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cuda",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0049,
+      "prep_only_ms_per_sample": 0.0245,
+      "model_only_sec": 0.2831,
+      "model_only_ms_per_sample": 1.4155,
+      "model_only_samples_per_sec": 706.47,
+      "e2e_sec": 0.308,
+      "e2e_ms_per_sample": 1.5398,
+      "e2e_samples_per_sec": 649.45,
+      "raw_prep_times_sec": [
+        0.0049,
+        0.00394,
+        0.0044,
+        0.00634,
+        0.00881
+      ],
+      "raw_model_only_times_sec": [
+        0.25408,
+        0.24544,
+        0.41646,
+        0.2831,
+        0.68218
+      ],
+      "raw_e2e_times_sec": [
+        0.28305,
+        0.30795,
+        0.26904,
+        0.41719,
+        0.39734
+      ]
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cpu",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.0319,
+      "prep_only_ms_per_sample": 0.0141,
+      "model_only_sec": 0.2813,
+      "model_only_ms_per_sample": 0.1241,
+      "model_only_samples_per_sec": 8056.48,
+      "e2e_sec": 0.3314,
+      "e2e_ms_per_sample": 0.1463,
+      "e2e_samples_per_sec": 6836.99,
+      "raw_prep_times_sec": [
+        0.0318,
+        0.03254,
+        0.0317,
+        0.03232,
+        0.03189
+      ],
+      "raw_model_only_times_sec": [
+        0.27856,
+        0.28126,
+        0.27087,
+        0.30257,
+        0.29671
+      ],
+      "raw_e2e_times_sec": [
+        0.29945,
+        0.33619,
+        0.31576,
+        0.33143,
+        0.33479
+      ]
+    },
+    {
+      "model": "LSTM (L-LR2)",
+      "device": "cpu",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.0041,
+      "prep_only_ms_per_sample": 0.0203,
+      "model_only_sec": 0.2243,
+      "model_only_ms_per_sample": 1.1215,
+      "model_only_samples_per_sec": 891.68,
+      "e2e_sec": 0.2435,
+      "e2e_ms_per_sample": 1.2173,
+      "e2e_samples_per_sec": 821.49,
+      "raw_prep_times_sec": [
+        0.00373,
+        0.00407,
+        0.00465,
+        0.00436,
+        0.00388
+      ],
+      "raw_model_only_times_sec": [
+        0.21808,
+        0.23116,
+        0.44142,
+        0.22429,
+        0.2113
+      ],
+      "raw_e2e_times_sec": [
+        0.23985,
+        0.32039,
+        0.27593,
+        0.21795,
+        0.24346
+      ]
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cuda",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.1813,
+      "prep_only_ms_per_sample": 0.08,
+      "model_only_sec": 4.9118,
+      "model_only_ms_per_sample": 2.1676,
+      "model_only_samples_per_sec": 461.34,
+      "e2e_sec": 4.9423,
+      "e2e_ms_per_sample": 2.1811,
+      "e2e_samples_per_sec": 458.49,
+      "raw_prep_times_sec": [
+        0.28361,
+        0.18133,
+        0.17064,
+        0.18433,
+        0.17004
+      ],
+      "raw_model_only_times_sec": [
+        5.19287,
+        4.9118,
+        4.84115,
+        4.85175,
+        5.08206
+      ],
+      "raw_e2e_times_sec": [
+        5.30811,
+        4.94235,
+        4.83837,
+        4.89541,
+        5.00243
+      ]
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cuda",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": null,
+      "prep_only_sec": 0.0465,
+      "prep_only_ms_per_sample": 0.2324,
+      "model_only_sec": 2.9961,
+      "model_only_ms_per_sample": 14.9807,
+      "model_only_samples_per_sec": 66.75,
+      "e2e_sec": 4.0884,
+      "e2e_ms_per_sample": 20.4422,
+      "e2e_samples_per_sec": 48.92,
+      "raw_prep_times_sec": [
+        0.05807,
+        0.05084,
+        0.03182,
+        0.04647,
+        0.02856
+      ],
+      "raw_model_only_times_sec": [
+        4.43539,
+        2.99613,
+        2.86849,
+        4.01002,
+        2.63258
+      ],
+      "raw_e2e_times_sec": [
+        3.57913,
+        4.08844,
+        2.57211,
+        4.58708,
+        4.1295
+      ]
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cpu",
+      "batch_size": 64,
+      "n_samples": 2266,
+      "warmup_batches": 4,
+      "repetitions": 3,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.1923,
+      "prep_only_ms_per_sample": 0.0849,
+      "model_only_sec": 123.4079,
+      "model_only_ms_per_sample": 54.4607,
+      "model_only_samples_per_sec": 18.36,
+      "e2e_sec": 120.9797,
+      "e2e_ms_per_sample": 53.3891,
+      "e2e_samples_per_sec": 18.73,
+      "raw_prep_times_sec": [
+        0.27284,
+        0.18674,
+        0.19234
+      ],
+      "raw_model_only_times_sec": [
+        124.42843,
+        123.40786,
+        118.95903
+      ],
+      "raw_e2e_times_sec": [
+        124.9937,
+        120.97973,
+        115.42256
+      ]
+    },
+    {
+      "model": "IndoBERT (B-WD1)",
+      "device": "cpu",
+      "batch_size": 1,
+      "n_samples": 200,
+      "warmup_batches": 30,
+      "repetitions": 5,
+      "cpu_threads": 8,
+      "prep_only_sec": 0.034,
+      "prep_only_ms_per_sample": 0.1701,
+      "model_only_sec": 8.4777,
+      "model_only_ms_per_sample": 42.3887,
+      "model_only_samples_per_sec": 23.59,
+      "e2e_sec": 8.6147,
+      "e2e_ms_per_sample": 43.0735,
+      "e2e_samples_per_sec": 23.22,
+      "raw_prep_times_sec": [
+        0.03475,
+        0.03402,
+        0.03343,
+        0.03139,
+        0.03468
+      ],
+      "raw_model_only_times_sec": [
+        8.51249,
+        8.4325,
+        8.47373,
+        8.47775,
+        8.57904
+      ],
+      "raw_e2e_times_sec": [
+        8.95655,
+        8.5917,
+        8.61469,
+        8.63124,
+        8.54174
+      ]
+    }
+  ]
+}

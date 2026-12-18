@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local caches & secrets
+.cache/
+.env
+.env.*
+
+# Model checkpoints & large artifacts
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pptx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

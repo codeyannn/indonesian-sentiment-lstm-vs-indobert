@@ -1,0 +1,43 @@
+{
+  "benchmark": [
+    {
+      "physical_batch_size": 4,
+      "grad_accum": 4,
+      "effective_batch_size": 16,
+      "status": "OK",
+      "total_elapsed_sec": 19.289,
+      "sec_per_optimizer_step": 0.3858,
+      "samples_per_sec": 41.47,
+      "peak_torch_allocated_mb": 2394.28,
+      "peak_torch_reserved_mb": 2692.0,
+      "nvml_vram_used_mb": 3440.75,
+      "gpu_temp_c": 59
+    },
+    {
+      "physical_batch_size": 8,
+      "grad_accum": 2,
+      "effective_batch_size": 16,
+      "status": "OK",
+      "total_elapsed_sec": 13.8068,
+      "sec_per_optimizer_step": 0.2761,
+      "samples_per_sec": 57.94,
+      "peak_torch_allocated_mb": 2451.75,
+      "peak_torch_reserved_mb": 2722.0,
+      "nvml_vram_used_mb": 3484.3,
+      "gpu_temp_c": 60
+    },
+    {
+      "physical_batch_size": 16,
+      "grad_accum": 1,
+      "effective_batch_size": 16,
+      "status": "OK",
+      "total_elapsed_sec": 12.2101,
+      "sec_per_optimizer_step": 0.2442,
+      "samples_per_sec": 65.52,
+      "peak_torch_allocated_mb": 2426.43,
+      "peak_torch_reserved_mb": 2752.0,
+      "nvml_vram_used_mb": 3496.46,
+      "gpu_temp_c": 60
+    }
+  ]
+}

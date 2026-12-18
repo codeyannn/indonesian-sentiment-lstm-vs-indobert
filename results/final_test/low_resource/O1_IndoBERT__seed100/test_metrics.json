@@ -1,0 +1,42 @@
+{
+  "exp_id": "O1-IndoBERT",
+  "seed": 100,
+  "train_samples": 2000,
+  "best_epoch": 4,
+  "val_macro_f1": 94.9515,
+  "test_metrics": {
+    "accuracy": 94.8808,
+    "macro_f1": 94.3968,
+    "weighted_f1": 94.8823,
+    "per_class": {
+      "negative_0": {
+        "precision": 92.6342,
+        "recall": 92.8661,
+        "f1": 92.75,
+        "support": 799
+      },
+      "positive_1": {
+        "precision": 96.1092,
+        "recall": 95.9782,
+        "f1": 96.0437,
+        "support": 1467
+      }
+    },
+    "confusion_matrix": [
+      [
+        742,
+        57
+      ],
+      [
+        59,
+        1408
+      ]
+    ],
+    "pred_distribution": {
+      "0": 801,
+      "1": 1465
+    },
+    "loss": 0.276291
+  },
+  "pure_train_sec": 190.7746
+}

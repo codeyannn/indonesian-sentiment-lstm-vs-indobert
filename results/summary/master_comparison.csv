@@ -1,0 +1,7 @@
+model,train_samples,test_macro_f1_mean,test_macro_f1_std,test_accuracy_mean,test_accuracy_std,total_params,avg_train_sec,gpu_e2e_bs64_ms,cpu_e2e_bs1_ms
+Majority Class Baseline,7926,39.2982,0.0,64.7396,0.0,0,0.0,,
+TF-IDF (1-2 gram) + LogReg,7926,90.3061,0.0,91.218,0.0,30995,0.9896,,
+"LSTM Best (L-LR2, Full)",7926,90.9885,0.6162,91.9241,0.535,830718,53.82,0.0668,1.2173
+"IndoBERT Best (B-WD1, Full)",7926,95.0038,0.2233,95.4546,0.1923,124442882,650.11,2.1811,43.0735
+"LSTM Low-Resource (O1, 2k)",2000,86.9836,0.2634,88.2612,0.1591,,14.38,,
+"IndoBERT Low-Resource (O1, 2k)",2000,94.3317,0.3345,94.8514,0.2221,124442882,203.64,,

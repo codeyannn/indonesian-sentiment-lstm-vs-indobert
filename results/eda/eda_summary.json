@@ -1,0 +1,142 @@
+{
+  "timestamp_utc": "2026-11-16T10:04:24.737492+00:00",
+  "model_tokenizer": "indobenchmark/indobert-base-p1",
+  "split_stats": {
+    "train": {
+      "num_samples": 7926,
+      "class_0_negative": 2797,
+      "class_1_positive": 5129,
+      "positive_ratio": 0.6471,
+      "near_dup_within_split": 1
+    },
+    "dev": {
+      "num_samples": 1132,
+      "class_0_negative": 409,
+      "class_1_positive": 723,
+      "positive_ratio": 0.6387,
+      "near_dup_within_split": 0
+    },
+    "test": {
+      "num_samples": 2266,
+      "class_0_negative": 799,
+      "class_1_positive": 1467,
+      "positive_ratio": 0.6474,
+      "near_dup_within_split": 0
+    },
+    "near_dup_overlaps": {
+      "train_dev": 1,
+      "train_test": 0,
+      "dev_test": 0
+    }
+  },
+  "length_distributions": {
+    "train": {
+      "whitespace_words": {
+        "count": 7926,
+        "min": 1,
+        "mean": 34.83,
+        "median": 31.0,
+        "p90": 68,
+        "p95": 72,
+        "p99": 79,
+        "max": 110
+      },
+      "lstm_regex_tokens": {
+        "count": 7926,
+        "min": 1,
+        "mean": 30.95,
+        "median": 27.0,
+        "p90": 61,
+        "p95": 64,
+        "p99": 69,
+        "max": 96
+      },
+      "indobert_wordpiece_subwords": {
+        "count": 7926,
+        "min": 3,
+        "mean": 39.73,
+        "median": 35.0,
+        "p90": 74,
+        "p95": 80,
+        "p99": 89,
+        "max": 132
+      },
+      "tokenization_time_sec": {
+        "lstm_regex": 0.0838,
+        "indobert_wordpiece": 0.2134
+      }
+    },
+    "dev": {
+      "whitespace_words": {
+        "count": 1132,
+        "min": 1,
+        "mean": 35.0,
+        "median": 30.0,
+        "p90": 68,
+        "p95": 71,
+        "p99": 79,
+        "max": 100
+      },
+      "lstm_regex_tokens": {
+        "count": 1132,
+        "min": 1,
+        "mean": 31.04,
+        "median": 27.0,
+        "p90": 61,
+        "p95": 63,
+        "p99": 69,
+        "max": 84
+      },
+      "indobert_wordpiece_subwords": {
+        "count": 1132,
+        "min": 3,
+        "mean": 39.84,
+        "median": 36.0,
+        "p90": 75,
+        "p95": 79,
+        "p99": 89,
+        "max": 108
+      },
+      "tokenization_time_sec": {
+        "lstm_regex": 0.01,
+        "indobert_wordpiece": 0.0754
+      }
+    },
+    "test": {
+      "whitespace_words": {
+        "count": 2266,
+        "min": 1,
+        "mean": 34.47,
+        "median": 30.0,
+        "p90": 67,
+        "p95": 72,
+        "p99": 78,
+        "max": 91
+      },
+      "lstm_regex_tokens": {
+        "count": 2266,
+        "min": 1,
+        "mean": 30.59,
+        "median": 27.0,
+        "p90": 60,
+        "p95": 63,
+        "p99": 69,
+        "max": 79
+      },
+      "indobert_wordpiece_subwords": {
+        "count": 2266,
+        "min": 3,
+        "mean": 39.38,
+        "median": 35.0,
+        "p90": 74,
+        "p95": 80,
+        "p99": 89,
+        "max": 108
+      },
+      "tokenization_time_sec": {
+        "lstm_regex": 0.0216,
+        "indobert_wordpiece": 0.0593
+      }
+    }
+  }
+}

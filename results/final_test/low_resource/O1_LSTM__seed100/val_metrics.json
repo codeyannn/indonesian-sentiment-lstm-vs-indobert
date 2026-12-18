@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T15:31:04.397733+00:00",
+  "exp_id": "O1-LSTM",
+  "seed": 100,
+  "model_type": "lstm",
+  "best_epoch": 13,
+  "convergence_epoch_95pct": 3,
+  "generalization_gap_loss": 0.746394,
+  "best_ckpt_train_loss_eval": 0.002658,
+  "val_metrics": {
+    "accuracy": 89.1343,
+    "macro_f1": 88.1049,
+    "weighted_f1": 89.0755,
+    "per_class": {
+      "negative_0": {
+        "precision": 86.6667,
+        "recall": 82.6406,
+        "f1": 84.6058,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 90.4313,
+        "recall": 92.8077,
+        "f1": 91.6041,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        338,
+        71
+      ],
+      [
+        52,
+        671
+      ]
+    ],
+    "pred_distribution": {
+      "0": 390,
+      "1": 742
+    },
+    "loss": 0.749052
+  },
+  "model_complexity": {
+    "total_params": 443418,
+    "trainable_params": 443418,
+    "checkpoint_size_mb": 1.695
+  }
+}

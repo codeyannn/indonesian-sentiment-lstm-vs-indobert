@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T11:34:59.861881+00:00",
+  "exp_id": "B0",
+  "seed": 42,
+  "model_type": "indobert",
+  "best_epoch": 5,
+  "convergence_epoch_95pct": 1,
+  "generalization_gap_loss": 0.22571,
+  "best_ckpt_train_loss_eval": 0.003014,
+  "val_metrics": {
+    "accuracy": 96.2014,
+    "macro_f1": 95.8826,
+    "weighted_f1": 96.2004,
+    "per_class": {
+      "negative_0": {
+        "precision": 94.8529,
+        "recall": 94.621,
+        "f1": 94.7368,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 96.9613,
+        "recall": 97.0954,
+        "f1": 97.0283,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        387,
+        22
+      ],
+      [
+        21,
+        702
+      ]
+    ],
+    "pred_distribution": {
+      "0": 408,
+      "1": 724
+    },
+    "loss": 0.228724
+  },
+  "model_complexity": {
+    "total_params": 124442882,
+    "trainable_params": 124442882,
+    "checkpoint_size_mb": 474.791
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T14:48:04.226714+00:00",
+  "exp_id": "B-WD2",
+  "seed": 42,
+  "model_type": "indobert",
+  "best_epoch": 5,
+  "convergence_epoch_95pct": 1,
+  "generalization_gap_loss": 0.233384,
+  "best_ckpt_train_loss_eval": 0.004028,
+  "val_metrics": {
+    "accuracy": 96.2014,
+    "macro_f1": 95.8998,
+    "weighted_f1": 96.2083,
+    "per_class": {
+      "negative_0": {
+        "precision": 93.9904,
+        "recall": 95.599,
+        "f1": 94.7879,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 97.486,
+        "recall": 96.5422,
+        "f1": 97.0118,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        391,
+        18
+      ],
+      [
+        25,
+        698
+      ]
+    ],
+    "pred_distribution": {
+      "0": 416,
+      "1": 716
+    },
+    "loss": 0.237412
+  },
+  "model_complexity": {
+    "total_params": 124442882,
+    "trainable_params": 124442882,
+    "checkpoint_size_mb": 474.791
+  }
+}

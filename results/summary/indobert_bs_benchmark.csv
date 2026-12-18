@@ -1,0 +1,4 @@
+physical_batch_size,grad_accum,effective_batch_size,status,total_elapsed_sec,sec_per_optimizer_step,samples_per_sec,peak_torch_allocated_mb,peak_torch_reserved_mb,nvml_vram_used_mb,gpu_temp_c
+4,4,16,OK,19.289,0.3858,41.47,2394.28,2692.0,3440.75,59
+8,2,16,OK,13.8068,0.2761,57.94,2451.75,2722.0,3484.3,60
+16,1,16,OK,12.2101,0.2442,65.52,2426.43,2752.0,3496.46,60

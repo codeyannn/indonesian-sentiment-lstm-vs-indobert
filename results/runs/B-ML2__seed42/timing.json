@@ -1,0 +1,30 @@
+{
+  "preprocessing": {
+    "train_tokenize_sec": 0.4356,
+    "val_tokenize_sec": 0.0524,
+    "total_prep_sec": 0.488
+  },
+  "epoch_1_train_sec": 121.4978,
+  "median_epoch_2_to_n_train_sec": 125.289,
+  "total_pure_train_sec": 621.5734,
+  "total_val_sec": 9.6949,
+  "time_to_best_val_sec": 247.9133,
+  "checkpoint_save_sec": 1.4505,
+  "peak_torch_allocated_mb": 2399.53,
+  "peak_torch_reserved_mb": 2704.0,
+  "nvml_snapshot_end": {
+    "nvml_vram_used_mb": 3641.91,
+    "nvml_vram_free_mb": 454.09,
+    "nvml_vram_total_mb": 4096.0,
+    "gpu_util_pct": 91,
+    "gpu_temp_c": 60
+  },
+  "process_ram_mb": 1882.14,
+  "nvml_snapshot_start": {
+    "nvml_vram_used_mb": 803.98,
+    "nvml_vram_free_mb": 3292.02,
+    "nvml_vram_total_mb": 4096.0,
+    "gpu_util_pct": 11,
+    "gpu_temp_c": 54
+  }
+}

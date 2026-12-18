@@ -1,0 +1,43 @@
+{
+  "exp_id": "O1-LSTM",
+  "seed": 100,
+  "train_samples": 2000,
+  "vocab_size": 3254,
+  "best_epoch": 13,
+  "val_macro_f1": 88.1049,
+  "test_metrics": {
+    "accuracy": 88.3054,
+    "macro_f1": 87.1292,
+    "weighted_f1": 88.2762,
+    "per_class": {
+      "negative_0": {
+        "precision": 84.1432,
+        "recall": 82.3529,
+        "f1": 83.2385,
+        "support": 799
+      },
+      "positive_1": {
+        "precision": 90.4987,
+        "recall": 91.5474,
+        "f1": 91.02,
+        "support": 1467
+      }
+    },
+    "confusion_matrix": [
+      [
+        658,
+        141
+      ],
+      [
+        124,
+        1343
+      ]
+    ],
+    "pred_distribution": {
+      "0": 782,
+      "1": 1484
+    },
+    "loss": 0.72763
+  },
+  "pure_train_sec": 15.2116
+}

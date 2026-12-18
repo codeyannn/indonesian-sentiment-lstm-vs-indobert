@@ -1,0 +1,140 @@
+{
+  "majority_class": {
+    "dev": {
+      "accuracy": 63.8693,
+      "macro_f1": 38.9757,
+      "weighted_f1": 49.787,
+      "per_class": {
+        "negative_0": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 409
+        },
+        "positive_1": {
+          "precision": 63.8693,
+          "recall": 100.0,
+          "f1": 77.9515,
+          "support": 723
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          409
+        ],
+        [
+          0,
+          723
+        ]
+      ],
+      "pred_distribution": {
+        "0": 0,
+        "1": 1132
+      }
+    },
+    "test": {
+      "accuracy": 64.7396,
+      "macro_f1": 39.2982,
+      "weighted_f1": 50.883,
+      "per_class": {
+        "negative_0": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 799
+        },
+        "positive_1": {
+          "precision": 64.7396,
+          "recall": 100.0,
+          "f1": 78.5963,
+          "support": 1467
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          799
+        ],
+        [
+          0,
+          1467
+        ]
+      ],
+      "pred_distribution": {
+        "0": 0,
+        "1": 2266
+      }
+    }
+  },
+  "tfidf_logreg": {
+    "fit_sec": 0.9896,
+    "vocab_features": 30995,
+    "dev": {
+      "accuracy": 91.0777,
+      "macro_f1": 90.2213,
+      "weighted_f1": 91.0241,
+      "per_class": {
+        "negative_0": {
+          "precision": 89.6907,
+          "recall": 85.0856,
+          "f1": 87.3275,
+          "support": 409
+        },
+        "positive_1": {
+          "precision": 91.8011,
+          "recall": 94.4675,
+          "f1": 93.1152,
+          "support": 723
+        }
+      },
+      "confusion_matrix": [
+        [
+          348,
+          61
+        ],
+        [
+          40,
+          683
+        ]
+      ],
+      "pred_distribution": {
+        "0": 388,
+        "1": 744
+      }
+    },
+    "test": {
+      "accuracy": 91.218,
+      "macro_f1": 90.3061,
+      "weighted_f1": 91.1826,
+      "per_class": {
+        "negative_0": {
+          "precision": 88.8601,
+          "recall": 85.8573,
+          "f1": 87.3329,
+          "support": 799
+        },
+        "positive_1": {
+          "precision": 92.4364,
+          "recall": 94.1377,
+          "f1": 93.2793,
+          "support": 1467
+        }
+      },
+      "confusion_matrix": [
+        [
+          686,
+          113
+        ],
+        [
+          86,
+          1381
+        ]
+      ],
+      "pred_distribution": {
+        "0": 772,
+        "1": 1494
+      }
+    }
+  }
+}

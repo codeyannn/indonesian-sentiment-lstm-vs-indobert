@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T10:57:21.412846+00:00",
+  "exp_id": "L-SL1",
+  "seed": 2026,
+  "model_type": "lstm",
+  "best_epoch": 9,
+  "convergence_epoch_95pct": 2,
+  "generalization_gap_loss": 0.318685,
+  "best_ckpt_train_loss_eval": 0.080347,
+  "val_metrics": {
+    "accuracy": 89.311,
+    "macro_f1": 88.1304,
+    "weighted_f1": 89.1688,
+    "per_class": {
+      "negative_0": {
+        "precision": 89.3443,
+        "recall": 79.9511,
+        "f1": 84.3871,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 89.295,
+        "recall": 94.6058,
+        "f1": 91.8737,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        327,
+        82
+      ],
+      [
+        39,
+        684
+      ]
+    ],
+    "pred_distribution": {
+      "0": 366,
+      "1": 766
+    },
+    "loss": 0.399032
+  },
+  "model_complexity": {
+    "total_params": 830718,
+    "trainable_params": 830718,
+    "checkpoint_size_mb": 3.172
+  }
+}

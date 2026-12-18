@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-16T13:11:16.259570+00:00",
+  "exp_id": "B-LR1",
+  "seed": 2026,
+  "model_type": "indobert",
+  "best_epoch": 2,
+  "convergence_epoch_95pct": 1,
+  "generalization_gap_loss": 0.100947,
+  "best_ckpt_train_loss_eval": 0.046103,
+  "val_metrics": {
+    "accuracy": 96.2014,
+    "macro_f1": 95.8782,
+    "weighted_f1": 96.1984,
+    "per_class": {
+      "negative_0": {
+        "precision": 95.0739,
+        "recall": 94.3765,
+        "f1": 94.7239,
+        "support": 409
+      },
+      "positive_1": {
+        "precision": 96.832,
+        "recall": 97.2337,
+        "f1": 97.0324,
+        "support": 723
+      }
+    },
+    "confusion_matrix": [
+      [
+        386,
+        23
+      ],
+      [
+        20,
+        703
+      ]
+    ],
+    "pred_distribution": {
+      "0": 406,
+      "1": 726
+    },
+    "loss": 0.14705
+  },
+  "model_complexity": {
+    "total_params": 124442882,
+    "trainable_params": 124442882,
+    "checkpoint_size_mb": 474.791
+  }
+}

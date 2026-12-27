@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indonesian Sentiment Benchmark — LSTM vs. IndoBERT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/css/tokens.css" />
+  <link rel="stylesheet" href="/static/icons/icons.css" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Editorial Masthead -->
+    <header class="masthead">
+      <div class="masthead-main">
+        <div class="title-block">
+          <h1>Indonesian Sentiment Classification: LSTM vs. IndoBERT</h1>
+          <p class="subtitle">
+            Studi empiris &amp; benchmark inferensi dua arsitektur NLP pada dataset ulasan Bahasa Indonesia di bawah batas GPU konsumer 4 GB VRAM.
+          </p>
+        </div>
+
+        <nav class="view-switcher" aria-label="Tampilan halaman">
+          <button type="button" class="tab-btn is-active" data-view="live" aria-pressed="true">
+            <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-run-play"></use></svg>
+            Live Inference
+          </button>
+          <button type="button" class="tab-btn" data-view="benchmark" aria-pressed="false">
+            <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-benchmark-bars"></use></svg>
+            Benchmark &amp; Ablasi
+          </button>
+          <button type="button" class="tab-btn" data-view="all" aria-pressed="false">
+            <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-copy-check"></use></svg>
+            Ringkasan Penuh
+          </button>
+        </nav>
+      </div>
+
+      <div class="telemetry-strip" aria-label="Metadata eksperimen">
+        <div class="telemetry-item">
+          <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-hardware-gpu"></use></svg>
+          <span id="meta-device">Memuat perangkat...</span>
+        </div>
+        <div class="telemetry-item">
+          <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-low-resource"></use></svg>
+          <span>55 Eksperimen &middot; 3 Seed &middot; Test N = 2,266</span>
+        </div>
+        <div class="telemetry-item">
+          <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-model-lstm"></use></svg>
+          <span>LSTM <code>L-LR2</code> (830K param)</span>
+        </div>
+        <div class="telemetry-item">
+          <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-model-indobert"></use></svg>
+          <span>IndoBERT <code>B-WD1</code> (124.4M param)</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- SECTION 1: LIVE INFERENCE LAB -->
+      <section id="section-live" class="view-section" aria-labelledby="heading-live">
+        <div class="section-head">
+          <h2 id="heading-live">Laboratorium Inferensi Langsung</h2>
+          <p>Uji kalimat ulasan Bahasa Indonesia secara bersamaan pada checkpoint terbaik LSTM dan IndoBERT untuk membandingkan prediksi, probabilitas, dan cara tokenisasi.</p>
+        </div>
+
+        <div class="composer-panel">
+          <div class="presets-row" aria-label="Contoh kalimat uji">
+            <span class="presets-label">
+              <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-preset-flask"></use></svg>
+              Skenario Uji:
+            </span>
+            <div id="presets-container" class="presets-list"></div>
+          </div>
+
+          <form id="predict-form" class="composer-form">
+            <label for="review-input" class="sr-only">Kalimat ulasan Bahasa Indonesia</label>
+            <textarea
+              id="review-input"
+              rows="3"
+              maxlength="2000"
+              placeholder="Ketik kalimat ulasan Bahasa Indonesia (misal: barangnya agak telat sampai tapi kualitasnya tidak mengecewakan sama sekali)..."
+              required
+            ></textarea>
+            <div class="composer-footer">
+              <div class="composer-meta">
+                <span id="preset-context" class="preset-context">Pilih skenario uji atau tulis kalimat sendiri.</span>
+                <span id="char-count" class="mono-muted">0 / 2000</span>
+              </div>
+              <button type="submit" id="predict-btn" class="btn-primary">
+                <svg class="ic" width="16" height="16" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-run-play"></use></svg>
+                <span>Analisis Sentimen</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div id="predict-error" class="alert-banner is-error" role="alert" hidden></div>
+
+        <div id="agreement-banner" class="agreement-banner" hidden>
+          <svg class="ic" width="18" height="18" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-negation-split"></use></svg>
+          <div id="agreement-text"></div>
+        </div>
+
+        <!-- Side-by-side Model Verdicts -->
+        <div class="comparison-grid">
+          <article class="model-card is-lstm" id="card-lstm">
+            <header class="model-card-head">
+              <div class="model-identity">
+                <span class="model-icon-badge is-lstm">
+                  <svg class="ic" width="20" height="20" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-model-lstm"></use></svg>
+                </span>
+                <div>
+                  <h3>LSTM <span class="model-tag">L-LR2</span></h3>
+                  <p class="model-desc">Recurrent from-scratch &middot; Regex vocab</p>
+                </div>
+              </div>
+              <span class="latency-pill" id="lstm-latency">
+                <svg class="ic" width="14" height="14" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-latency-speed"></use></svg>
+                <span>-- ms</span>
+              </span>
+            </header>
+
+            <div class="verdict-row">
+              <span class="verdict-badge" id="lstm-verdict">Menunggu input</span>
+              <div class="confidence-readout">
+                <span class="confidence-value" id="lstm-confidence">--%</span>
+                <span class="confidence-label">keyakinan</span>
+              </div>
+            </div>
+
+            <div class="prob-meter" aria-label="Distribusi probabilitas LSTM">
+              <div class="prob-labels">
+                <span>Negatif <strong id="lstm-prob-neg">--%</strong></span>
+                <span>Positif <strong id="lstm-prob-pos">--%</strong></span>
+              </div>
+              <div class="prob-track">
+                <div class="prob-fill is-neg" id="lstm-bar-neg" style="width: 50%"></div>
+                <div class="prob-fill is-pos" id="lstm-bar-pos" style="width: 50%"></div>
+              </div>
+            </div>
+
+            <div class="token-panel">
+              <div class="token-panel-head">
+                <span class="token-title">
+                  <svg class="ic" width="15" height="15" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-token-regex"></use></svg>
+                  Tokenisasi Regex
+                </span>
+                <span class="token-stats" id="lstm-token-stats">-- token</span>
+              </div>
+              <div class="token-stream" id="lstm-tokens"></div>
+            </div>
+          </article>
+
+          <article class="model-card is-bert" id="card-bert">
+            <header class="model-card-head">
+              <div class="model-identity">
+                <span class="model-icon-badge is-bert">
+                  <svg class="ic" width="20" height="20" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-model-indobert"></use></svg>
+                </span>
+                <div>
+                  <h3>IndoBERT <span class="model-tag">B-WD1</span></h3>
+                  <p class="model-desc">Pretrained Transformer &middot; WordPiece</p>
+                </div>
+              </div>
+              <span class="latency-pill" id="bert-latency">
+                <svg class="ic" width="14" height="14" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-latency-speed"></use></svg>
+                <span>-- ms</span>
+              </span>
+            </header>
+
+            <div class="verdict-row">
+              <span class="verdict-badge" id="bert-verdict">Menunggu input</span>
+              <div class="confidence-readout">
+                <span class="confidence-value" id="bert-confidence">--%</span>
+                <span class="confidence-label">keyakinan</span>
+              </div>
+            </div>
+
+            <div class="prob-meter" aria-label="Distribusi probabilitas IndoBERT">
+              <div class="prob-labels">
+                <span>Negatif <strong id="bert-prob-neg">--%</strong></span>
+                <span>Positif <strong id="bert-prob-pos">--%</strong></span>
+              </div>
+              <div class="prob-track">
+                <div class="prob-fill is-neg" id="bert-bar-neg" style="width: 50%"></div>
+                <div class="prob-fill is-pos" id="bert-bar-pos" style="width: 50%"></div>
+              </div>
+            </div>
+
+            <div class="token-panel">
+              <div class="token-panel-head">
+                <span class="token-title">
+                  <svg class="ic" width="15" height="15" aria-hidden="true"><use href="/static/icons/sprite.svg#ic-token-wordpiece"></use></svg>
+                  Subword WordPiece
+                </span>
+                <span class="token-stats" id="bert-token-stats">-- subword</span>
+              </div>
+              <div class="token-stream" id="bert-tokens"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: EMPIRICAL BENCHMARK & ABLATION -->
+      <section id="section-benchmark" class="view-section" aria-labelledby="heading-benchmark" hidden>
+        <div class="section-head">
+          <h2 id="heading-benchmark">Hasil Benchmark Empiris &amp; Analisis Trade-off</h2>
+          <p>Seluruh metrik dibaca langsung dari artefak evaluasi final <code>test.csv</code> (N = 2,266) dengan isolasi data uji ketat dan 3 seed deterministik.</p>
+        </div>
+
+        <!-- Headline Findings Strip -->
+        <div class="findings-strip" id="findings-strip">
+          <div class="finding-cell">
+            <span class="finding-label">Keunggulan Ensemble IndoBERT</span>
+            <strong class="finding-value is-bert" id="kpi-f1-gain">+3.55 pt</strong>
+            <span class="finding-sub" id="kpi-f1-ci">95.40% vs 91.85% Macro F1</span>
+          </div>
+          <div class="finding-cell">
+            <span class="finding-label">Uji Signifikansi McNemar</span>
+            <strong class="finding-value" id="kpi-mcnemar">p = 1.13e-8</strong>
+            <span class="finding-sub" id="kpi-mcnemar-sub">108 IndoBERT benar vs 38 LSTM</span>
+          </div>
+          <div class="finding-cell">
+            <span class="finding-label">Ketahanan Low-Resource (2k)</span>
+            <strong class="finding-value is-bert" id="kpi-lowres">-0.67 pt</strong>
+            <span class="finding-sub" id="kpi-lowres-sub">IndoBERT vs -4.01 pt pada LSTM</span>
+          </div>
+          <div class="finding-cell">
+            <span class="finding-label">Kecepatan Inferensi LSTM</span>
+            <strong class="finding-value is-lstm" id="kpi-speedup">32.6&times;</strong>
+            <span class="finding-sub" id="kpi-speedup-sub">GPU bs=64 &middot; 35.4&times; di CPU bs=1</span>
+          </div>
+        </div>
+
+        <div class="analytics-grid">
+          <!-- Chart 1: Master Model Comparison & Low-Resource -->
+          <article class="chart-panel">
+            <header class="panel-head">
+              <h3>Perbandingan Test Macro F1 (Full vs. Low-Resource)</h3>
+              <p>Rata-rata 3 seed pada <code>test.csv</code> beserta simpangan baku.</p>
+            </header>
+            <div id="chart-master" class="bar-chart"></div>
+          </article>
+
+          <!-- Chart 2: Negation Subgroup Analysis -->
+          <article class="chart-panel">
+            <header class="panel-head">
+              <h3>Ketahanan terhadap Kalimat Negasi</h3>
+              <p>Performa 3-Seed Ensemble pada subgrup Non-Negasi (N=1,301) vs. Negasi (N=965).</p>
+            </header>
+            <div id="chart-negation" class="grouped-chart"></div>
+          </article>
+
+          <!-- Chart 3: End-to-End Inference Latency -->
+          <article class="chart-panel">
+            <header class="panel-head">
+              <h3>Trade-off Latensi Inferensi End-to-End</h3>
+              <p>Waktu rata-rata per sampel (tokenisasi + forward pass) pada GPU &amp; CPU.</p>
+            </header>
+            <div id="chart-latency" class="latency-table-wrap"></div>
+          </article>
+
+          <!-- Chart 4: 3-Seed Ensemble Confusion Matrices -->
+          <article class="chart-panel">
+            <header class="panel-head">
+              <h3>Confusion Matrix 3-Seed Ensemble (N = 2,266)</h3>
+              <p>Distribusi prediksi aktual vs. model pada kelas Negatif (799) &amp; Positif (1,467).</p>
+            </header>
+            <div id="chart-cm" class="cm-grid"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>Muhammad Maulana Adrian &middot; Natural Language Processing (Tugas 3)</span>
+      <span>Dataset: <code>sepidmnorozy/Indonesian_sentiment</code> &middot; Custom Outline Icons</span>
+    </footer>
+  </div>
+
+  <script src="/static/js/app.js" defer></script>
+</body>
+</html>

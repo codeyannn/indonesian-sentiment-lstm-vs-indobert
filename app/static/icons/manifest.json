@@ -1,0 +1,177 @@
+{
+  "name": "nlp-benchmark-icons",
+  "style": "nlp-editorial-outline",
+  "framework": "svg",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "model-lstm",
+      "label": "LSTM Recurrent Cell",
+      "group": "models",
+      "tags": [
+        "lstm",
+        "recurrent",
+        "sequence",
+        "model"
+      ],
+      "component": "ModelLstmIcon"
+    },
+    {
+      "name": "model-indobert",
+      "label": "IndoBERT Attention",
+      "group": "models",
+      "tags": [
+        "indobert",
+        "transformer",
+        "attention",
+        "bert"
+      ],
+      "component": "ModelIndobertIcon"
+    },
+    {
+      "name": "token-regex",
+      "label": "Regex Word Tokens",
+      "group": "tokenization",
+      "tags": [
+        "regex",
+        "tokens",
+        "words",
+        "brackets"
+      ],
+      "component": "TokenRegexIcon"
+    },
+    {
+      "name": "token-wordpiece",
+      "label": "WordPiece Subwords",
+      "group": "tokenization",
+      "tags": [
+        "wordpiece",
+        "subword",
+        "tokenizer",
+        "split"
+      ],
+      "component": "TokenWordpieceIcon"
+    },
+    {
+      "name": "sentiment-positive",
+      "label": "Positive Sentiment",
+      "group": "sentiment",
+      "tags": [
+        "positive",
+        "sentiment",
+        "smile",
+        "class-1"
+      ],
+      "component": "SentimentPositiveIcon"
+    },
+    {
+      "name": "sentiment-negative",
+      "label": "Negative Sentiment",
+      "group": "sentiment",
+      "tags": [
+        "negative",
+        "sentiment",
+        "frown",
+        "class-0"
+      ],
+      "component": "SentimentNegativeIcon"
+    },
+    {
+      "name": "negation-split",
+      "label": "Negation & Contrast",
+      "group": "analysis",
+      "tags": [
+        "negation",
+        "contrast",
+        "flip",
+        "arrows"
+      ],
+      "component": "NegationSplitIcon"
+    },
+    {
+      "name": "latency-speed",
+      "label": "Inference Latency",
+      "group": "metrics",
+      "tags": [
+        "latency",
+        "speed",
+        "ms",
+        "gauge"
+      ],
+      "component": "LatencySpeedIcon"
+    },
+    {
+      "name": "low-resource",
+      "label": "Low-Resource Data",
+      "group": "metrics",
+      "tags": [
+        "dataset",
+        "low-resource",
+        "samples",
+        "database"
+      ],
+      "component": "LowResourceIcon"
+    },
+    {
+      "name": "benchmark-bars",
+      "label": "Benchmark Comparison",
+      "group": "metrics",
+      "tags": [
+        "benchmark",
+        "chart",
+        "f1",
+        "accuracy"
+      ],
+      "component": "BenchmarkBarsIcon"
+    },
+    {
+      "name": "hardware-gpu",
+      "label": "Compute Hardware",
+      "group": "telemetry",
+      "tags": [
+        "gpu",
+        "cpu",
+        "hardware",
+        "cuda",
+        "chip"
+      ],
+      "component": "HardwareGpuIcon"
+    },
+    {
+      "name": "preset-flask",
+      "label": "Test Presets",
+      "group": "actions",
+      "tags": [
+        "preset",
+        "experiment",
+        "lab",
+        "sample"
+      ],
+      "component": "PresetFlaskIcon"
+    },
+    {
+      "name": "run-play",
+      "label": "Run Inference",
+      "group": "actions",
+      "tags": [
+        "run",
+        "play",
+        "predict",
+        "execute"
+      ],
+      "component": "RunPlayIcon"
+    },
+    {
+      "name": "copy-check",
+      "label": "Verified Stat",
+      "group": "actions",
+      "tags": [
+        "verified",
+        "check",
+        "statistical",
+        "valid"
+      ],
+      "component": "CopyCheckIcon"
+    }
+  ]
+}

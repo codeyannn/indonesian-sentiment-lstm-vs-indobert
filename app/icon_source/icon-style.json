@@ -1,0 +1,84 @@
+{
+  "name": "nlp-editorial-outline",
+  "grid": 24,
+  "live": 20,
+  "paint": "stroke",
+  "prefix": "ic",
+  "stroke": {
+    "width": 1.75,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "radius": {
+    "outer": 2,
+    "inner": 1
+  },
+  "tones": {
+    "line": {
+      "fallbackOpacity": 1
+    }
+  },
+  "palette": {
+    "light": {
+      "default": {
+        "line": { "hex": "#43434A", "token": "--ink-secondary" }
+      },
+      "hover": {
+        "line": { "hex": "#18181B", "token": "--ink-primary" }
+      },
+      "active": {
+        "line": { "hex": "#2B4C7E", "token": "--accent-bert" }
+      },
+      "disabled": {
+        "line": { "hex": "#8C8C96", "token": "--ink-faint" }
+      }
+    },
+    "dark": {
+      "default": {
+        "line": "#B8B8C2"
+      },
+      "hover": {
+        "line": "#F4F4F6"
+      },
+      "active": {
+        "line": "#8EB0E0"
+      },
+      "disabled": {
+        "line": "#63636D"
+      }
+    }
+  },
+  "sizes": [16, 20, 24],
+  "darkMode": "class",
+  "context": {
+    "font": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "radius": 10,
+    "brand": "#2B4C7E",
+    "onBrand": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "sidebar": "#F7F5F0",
+    "text": "#18181B",
+    "border": "#E5E0D6",
+    "surfaceDark": "#15161A",
+    "sidebarDark": "#1D1E24",
+    "textDark": "#ECECE8",
+    "borderDark": "#2E303A"
+  },
+  "rationale": [
+    {
+      "decision": "Outline 1.75px rounded stroke on 24px grid",
+      "because": "Matches Editorial / Scientific Light typography (Source Serif 4 + Plus Jakarta Sans) with crisp 16px-24px legibility",
+      "source": "app/static/css/tokens.css:3"
+    },
+    {
+      "decision": "Outer radius 2px, inner 1px",
+      "because": "Balances technical precision with soft 10px card corners (--radius-md)",
+      "source": "app/static/css/tokens.css:45"
+    },
+    {
+      "decision": "Token-linked light palette (--ink-secondary / --accent-bert)",
+      "because": "Icons stay synchronized with Editorial paper and IndoBERT indigo accent",
+      "source": "app/static/css/tokens.css:10"
+    }
+  ]
+}

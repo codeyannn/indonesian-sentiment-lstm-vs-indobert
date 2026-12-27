@@ -1,0 +1,22 @@
+{
+  "name": "nlp-benchmark-icons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Icon library generated with generate-icons (nlp-editorial-outline style).",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "src",
+    "svg",
+    "sprite.svg",
+    "icons.css",
+    "manifest.json"
+  ],
+  "exports": {
+    "./icons.css": "./icons.css",
+    "./sprite.svg": "./sprite.svg",
+    "./svg/*": "./svg/*",
+    "./manifest.json": "./manifest.json"
+  }
+}

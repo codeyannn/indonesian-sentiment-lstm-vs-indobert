@@ -1,0 +1,62 @@
+/* Design tokens: Editorial / Scientific Light for NLP Benchmark Portfolio */
+:root {
+  /* Surfaces */
+  --bg-paper: #F7F5F0;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFECE5;
+  --bg-inset: #F3F0E9;
+
+  /* Ink & Typography */
+  --ink-primary: #18181B;
+  --ink-secondary: #43434A;
+  --ink-muted: #65656E;
+  --ink-faint: #8C8C96;
+
+  /* Borders & Rules */
+  --border-subtle: #E5E0D6;
+  --border-strong: #CEC7B9;
+
+  /* Model Accents (domain-calibrated: IndoBERT vs LSTM) */
+  --accent-bert: #2B4C7E;
+  --accent-bert-soft: #EBF1F9;
+  --accent-bert-border: #BDD0E8;
+  --accent-bert-ink: #1C355B;
+
+  --accent-lstm: #B85220;
+  --accent-lstm-soft: #FBF0E9;
+  --accent-lstm-border: #EBCAB6;
+  --accent-lstm-ink: #8A3B14;
+
+  /* Sentiment Semantics */
+  --sem-pos: #186F4F;
+  --sem-pos-soft: #E8F5EF;
+  --sem-pos-border: #B5DFCC;
+
+  --sem-neg: #B03025;
+  --sem-neg-soft: #FCECEB;
+  --sem-neg-border: #EBBDB9;
+
+  /* Disagreement / Warning */
+  --sem-warn: #946200;
+  --sem-warn-soft: #FDF6E3;
+  --sem-warn-border: #E9D59E;
+
+  /* Typography */
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Scale */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Elevation (soft offset shadow, no neon glow) */
+  --shadow-card: 0 1px 2px rgba(24, 24, 27, 0.04), 0 4px 12px rgba(24, 24, 27, 0.03);
+  --shadow-focus: 0 0 0 3px rgba(43, 76, 126, 0.18);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-base: 260ms;
+}

@@ -1,0 +1,169 @@
+{
+  "package": {
+    "name": "nlp-benchmark-icons",
+    "version": "1.0.0"
+  },
+  "framework": "svg",
+  "style": "./icon-style.json",
+  "icons": [
+    {
+      "name": "model-lstm",
+      "label": "LSTM Recurrent Cell",
+      "group": "models",
+      "tags": ["lstm", "recurrent", "sequence", "model"],
+      "shapes": [
+        { "tone": "line", "type": "rect", "x": 5, "y": 10.5, "width": 14, "height": 8.5, "rx": 2 },
+        { "tone": "line", "type": "path", "d": "M8 10.5V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3.5" },
+        { "tone": "line", "type": "path", "d": "M14 8.5l2 2 2-2" },
+        { "tone": "line", "type": "circle", "cx": 12, "cy": 14.75, "r": 1.1, "paint": "fill" }
+      ]
+    },
+    {
+      "name": "model-indobert",
+      "label": "IndoBERT Attention",
+      "group": "models",
+      "tags": ["indobert", "transformer", "attention", "bert"],
+      "shapes": [
+        { "tone": "line", "type": "circle", "cx": 6.5, "cy": 6.5, "r": 2 },
+        { "tone": "line", "type": "circle", "cx": 17.5, "cy": 6.5, "r": 2 },
+        { "tone": "line", "type": "circle", "cx": 6.5, "cy": 17.5, "r": 2 },
+        { "tone": "line", "type": "circle", "cx": 17.5, "cy": 17.5, "r": 2 },
+        { "tone": "line", "type": "path", "d": "M6.5 8.5v7M17.5 8.5v7M8 8l8 8M16 8l-8 8" }
+      ]
+    },
+    {
+      "name": "token-regex",
+      "label": "Regex Word Tokens",
+      "group": "tokenization",
+      "tags": ["regex", "tokens", "words", "brackets"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M7.5 5.5H5.5a1.5 1.5 0 0 0-1.5 1.5v10a1.5 1.5 0 0 0 1.5 1.5h2" },
+        { "tone": "line", "type": "path", "d": "M16.5 5.5h2A1.5 1.5 0 0 1 20 7v10a1.5 1.5 0 0 1-1.5 1.5h-2" },
+        { "tone": "line", "type": "path", "d": "M9 12h6" }
+      ]
+    },
+    {
+      "name": "token-wordpiece",
+      "label": "WordPiece Subwords",
+      "group": "tokenization",
+      "tags": ["wordpiece", "subword", "tokenizer", "split"],
+      "shapes": [
+        { "tone": "line", "type": "rect", "x": 3.5, "y": 7.5, "width": 6.5, "height": 9, "rx": 2 },
+        { "tone": "line", "type": "rect", "x": 14, "y": 7.5, "width": 6.5, "height": 9, "rx": 2 },
+        { "tone": "line", "type": "path", "d": "M12 4.5v2.5M12 17v2.5" }
+      ]
+    },
+    {
+      "name": "sentiment-positive",
+      "label": "Positive Sentiment",
+      "group": "sentiment",
+      "tags": ["positive", "sentiment", "smile", "class-1"],
+      "shapes": [
+        { "tone": "line", "type": "circle", "cx": 12, "cy": 12, "r": 8.5 },
+        { "tone": "line", "type": "path", "d": "M8.5 13.8a4 4 0 0 0 7 0" },
+        { "tone": "line", "type": "circle", "cx": 9.3, "cy": 9.8, "r": 1.05, "paint": "fill" },
+        { "tone": "line", "type": "circle", "cx": 14.7, "cy": 9.8, "r": 1.05, "paint": "fill" }
+      ]
+    },
+    {
+      "name": "sentiment-negative",
+      "label": "Negative Sentiment",
+      "group": "sentiment",
+      "tags": ["negative", "sentiment", "frown", "class-0"],
+      "shapes": [
+        { "tone": "line", "type": "circle", "cx": 12, "cy": 12, "r": 8.5 },
+        { "tone": "line", "type": "path", "d": "M8.5 15.8a4 4 0 0 1 7 0" },
+        { "tone": "line", "type": "circle", "cx": 9.3, "cy": 9.8, "r": 1.05, "paint": "fill" },
+        { "tone": "line", "type": "circle", "cx": 14.7, "cy": 9.8, "r": 1.05, "paint": "fill" }
+      ]
+    },
+    {
+      "name": "negation-split",
+      "label": "Negation & Contrast",
+      "group": "analysis",
+      "tags": ["negation", "contrast", "flip", "arrows"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M5 8.5h13.5" },
+        { "tone": "line", "type": "path", "d": "M15.5 5.5l3 3-3 3" },
+        { "tone": "line", "type": "path", "d": "M19 15.5H5.5" },
+        { "tone": "line", "type": "path", "d": "M8.5 12.5l-3 3 3 3" }
+      ]
+    },
+    {
+      "name": "latency-speed",
+      "label": "Inference Latency",
+      "group": "metrics",
+      "tags": ["latency", "speed", "ms", "gauge"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M4.5 15.5a7.5 7.5 0 1 1 15 0" },
+        { "tone": "line", "type": "path", "d": "M12 15.5l3.8-4.5" },
+        { "tone": "line", "type": "circle", "cx": 12, "cy": 15.5, "r": 1.1, "paint": "fill" },
+        { "tone": "line", "type": "path", "d": "M5.5 19h13" }
+      ]
+    },
+    {
+      "name": "low-resource",
+      "label": "Low-Resource Data",
+      "group": "metrics",
+      "tags": ["dataset", "low-resource", "samples", "database"],
+      "shapes": [
+        { "tone": "line", "type": "ellipse", "cx": 12, "cy": 6.5, "rx": 7, "ry": 2.5 },
+        { "tone": "line", "type": "path", "d": "M5 6.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5" },
+        { "tone": "line", "type": "path", "d": "M5 11.5v5c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-5" }
+      ]
+    },
+    {
+      "name": "benchmark-bars",
+      "label": "Benchmark Comparison",
+      "group": "metrics",
+      "tags": ["benchmark", "chart", "f1", "accuracy"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M4 19.5h16" },
+        { "tone": "line", "type": "path", "d": "M7 16v-4.5" },
+        { "tone": "line", "type": "path", "d": "M12 16V8.5" },
+        { "tone": "line", "type": "path", "d": "M17 16V5" }
+      ]
+    },
+    {
+      "name": "hardware-gpu",
+      "label": "Compute Hardware",
+      "group": "telemetry",
+      "tags": ["gpu", "cpu", "hardware", "cuda", "chip"],
+      "shapes": [
+        { "tone": "line", "type": "rect", "x": 6.5, "y": 6.5, "width": 11, "height": 11, "rx": 2 },
+        { "tone": "line", "type": "rect", "x": 10, "y": 10, "width": 4, "height": 4, "rx": 0.8 },
+        { "tone": "line", "type": "path", "d": "M9.5 3.5v3M14.5 3.5v3M9.5 17.5v3M14.5 17.5v3M3.5 9.5h3M3.5 14.5h3M17.5 9.5h3M17.5 14.5h3" }
+      ]
+    },
+    {
+      "name": "preset-flask",
+      "label": "Test Presets",
+      "group": "actions",
+      "tags": ["preset", "experiment", "lab", "sample"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M9.5 4h5" },
+        { "tone": "line", "type": "path", "d": "M10.5 4v5l-4.8 7.8a1.6 1.6 0 0 0 1.35 2.45h9.9a1.6 1.6 0 0 0 1.35-2.45L13.5 9V4" },
+        { "tone": "line", "type": "path", "d": "M7.5 14.5h9" }
+      ]
+    },
+    {
+      "name": "run-play",
+      "label": "Run Inference",
+      "group": "actions",
+      "tags": ["run", "play", "predict", "execute"],
+      "shapes": [
+        { "tone": "line", "type": "path", "d": "M7.5 5.8a1.2 1.2 0 0 1 1.8-1l9.5 6.2a1.2 1.2 0 0 1 0 2l-9.5 6.2a1.2 1.2 0 0 1-1.8-1V5.8z" }
+      ]
+    },
+    {
+      "name": "copy-check",
+      "label": "Verified Stat",
+      "group": "actions",
+      "tags": ["verified", "check", "statistical", "valid"],
+      "shapes": [
+        { "tone": "line", "type": "rect", "x": 4, "y": 4, "width": 16, "height": 16, "rx": 2.5 },
+        { "tone": "line", "type": "path", "d": "M8.5 12.2l2.3 2.3 4.7-4.8" }
+      ]
+    }
+  ]
+}
